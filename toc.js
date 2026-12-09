@@ -128,9 +128,13 @@
     while (anchor.parentNode && anchor.parentNode !== scope) anchor = anchor.parentNode;
     if (anchor.parentNode !== scope) anchor = first;
 
-    /* אם יש שורת נתונים לפני הכותרת, התפריט ייכנס לפניה כדי לא לשבור אותה */
-    var prev = anchor.previousElementSibling;
-    if (prev && prev.classList && prev.classList.contains('stat-row')) anchor = prev;
+    /*
+      התפריט נכנס ישירות לפני הכותרת הראשונה, כלומר אחרי שורת הנתונים
+      אם יש כזו. קודם הוא נכנס לפני שורת הנתונים, ומכיוון שהוא נוצר
+      אחרי הציור הראשון, הוא דחף אותה למטה בנייד: קפיצת פריסה של כ-0.07
+      עד 0.29 בעמודי תחבורה ו-ETA. אחרי שורת הנתונים הוא דוחף רק תוכן
+      שנמצא ממילא מתחת לקצה המסך.
+    */
     anchor.parentNode.insertBefore(box, anchor);
   }
 
