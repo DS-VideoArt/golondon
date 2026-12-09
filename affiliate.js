@@ -110,7 +110,7 @@
   var BRANDS = [
     [/(^|\.)tiqets\.com$/i, 'Tiqets'], [/(^|\.)getyourguide\.com$/i, 'GetYourGuide'], [/(^|\.)booking\.com$/i, 'Booking'],
     [/(^|\.)airalo\.com$/i, 'Airalo'], [/(^|\.)aviasales\.com$/i, 'Aviasales'], [/(^|\.)kiwitaxi\.com$/i, 'Kiwitaxi'],
-    [/(^|\.)discovercars\.com$|(^|\.)autoeurope\./i, 'DiscoverCars'], [/(^|\.)ektatraveling\.(com|tpx\.li)$/i, 'EKTA'],
+    [/(^|\.)discovercars\.com$/i, 'DiscoverCars'], [/(^|\.)autoeurope\./i, 'AutoEurope'], [/(^|\.)ektatraveling\.(com|tpx\.li)$/i, 'EKTA'],
     [/(^|\.)passportcard\.co\.il$/i, 'PassportCard'], [/(^|\.)tripguaranty\.co\.il$/i, 'Trip Guaranty']
   ];
   function brandFor(url) {
