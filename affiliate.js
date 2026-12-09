@@ -146,6 +146,17 @@
     return status === 'commercial_direct' ? 'noopener nofollow' : 'noopener';
   }
 
+  /*
+    ה-sub_id שמופיע בדוחות של טרוולפייאאוטס הוא בדיוק המחרוזת שיושבת
+    בקישור. גוזרים אותו מהקישור ולא בונים אותו מחדש, כדי ששני הצדדים
+    לא יוכלו להיפרד זה מזה. קישור קבוע, בלי sub_id, מחזיר מחרוזת ריקה.
+  */
+  function subIdOf(url) {
+    var m = /[?&]sub_id=([^&#]*)/.exec(String(url || ''));
+    if (!m) return '';
+    try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
+  }
+
   function reportClick(d) {
     d = d || {};
     var clicked = cleanUrl(d.clicked_url);
@@ -158,7 +169,8 @@
       destination_url: cleanUrl(d.destination_url || d.clicked_url),
       link_text: String(d.link_text || '').replace(/\s+/g, ' ').trim().slice(0, 60),
       affiliate_status: d.affiliate_status || statusFor(d.clicked_url),
-      product_slug: String(d.product_slug || '').slice(0, 60)
+      product_slug: String(d.product_slug || '').slice(0, 60),
+      sub_id: subIdOf(d.clicked_url)
     };
     if (d.source_component) detail.source_component = d.source_component;
     if (d.place_id) detail.place_id = d.place_id;
@@ -196,6 +208,34 @@
     if (net.trs) params.push('trs=' + encodeURIComponent(net.trs));
 
     return net.redirect_base + '?' + params.join('&');
+  }
+
+  /*
+    חשיפה של כרטיס. בלי זה אפשר לדעת רק מי לחץ, ולא כמה אנשים בכלל
+    ראו את ההצעה, ואז אי אפשר להבדיל בין כרטיס שלא משכנע לכרטיס
+    שיושב במקום שאף אחד לא מגיע אליו.
+    נשלח פעם אחת לכל כרטיס בכל טעינת עמוד, כשחצי ממנו נכנס למסך.
+    כרטיס שמוסתר בתוך קבוצה מקופלת אינו נספר, וזה נכון: לא ראו אותו.
+  */
+  var seen = null;
+  function watchCard(a, detail) {
+    if (typeof IntersectionObserver !== 'function') return;
+    if (!seen) {
+      seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var el = en.target;
+          seen.unobserve(el);
+          if (el.__affSeen) return;
+          el.__affSeen = true;
+          document.dispatchEvent(new CustomEvent('golondon:affiliate-impression', {
+            detail: el.__affDetail || {}
+          }));
+        });
+      }, { threshold: 0.5 });
+    }
+    a.__affDetail = detail;
+    seen.observe(a);
   }
 
   function buildCard(cfg, offer, slotId, offerId, opts) {
@@ -256,6 +296,13 @@
         offer: offerId, slot: slotId, page: currentPageId(), brand: offer.brand,
         clicked_url: a.href, destination_url: offer.url, link_text: offer.cta || ''
       });
+    });
+
+    watchCard(a, {
+      offer: offerId, slot: slotId, page: currentPageId(),
+      brand: offer.brand || brandFor(a.href),
+      affiliate_status: statusFor(a.href),
+      sub_id: subIdOf(a.href)
     });
 
     return a;

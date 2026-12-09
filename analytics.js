@@ -19,7 +19,10 @@
     month_select      לחיצה על חודש, כולל שם החודש
     category_open     כניסה לאשכול תוכן מדף הבית
     video_click       לחיצה על סרטון יוטיוב
-    affiliate_click   לחיצה על קישור הכנסה, כולל הספק והמיקום בעמוד
+    affiliate_click   לחיצה על קישור הכנסה, כולל הספק, המיקום בעמוד
+                      וה-sub_id שנרשם אצל טרוולפייאאוטס (מ-9.12.2026)
+    affiliate_impression  כרטיס הכנסה נראה על המסך, פעם אחת לכל כרטיס
+                      בכל טעינת עמוד (מ-9.12.2026)
 
   מה נמדד בקריאה מפורשת מתוך העמודים:
       planner_start, planner_complete, planner_mode, route_created,
@@ -273,6 +276,28 @@
     if (d.product_slug) payload.product_slug = String(d.product_slug).slice(0, 60);
     if (d.source_component) payload.source_component = d.source_component;
     if (d.place_id) payload.place_id = d.place_id;
+    /* אותה מחרוזת בדיוק שנרשמת בדוח SubID של טרוולפייאאוטס. נוסף ב-9.12.2026 */
+    if (d.sub_id) payload.sub_id = String(d.sub_id).slice(0, 60);
     track('affiliate_click', payload);
+  });
+
+  /*
+    חשיפה של כרטיס הכנסה, אירוע חדש מ-9.12.2026.
+    נשלח פעם אחת לכל כרטיס בכל טעינת עמוד, מתוך affiliate.js,
+    ברגע שחצי מהכרטיס נכנס למסך. יחד עם affiliate_click הוא נותן
+    את היחס שחסר: כמה ראו מול כמה לחצו, לכל עמוד ולכל הצעה.
+    אינו מוגדר כאירוע מרכזי, והוא לא משנה שום אירוע קיים.
+  */
+  document.addEventListener('golondon:affiliate-impression', function (e) {
+    var d = (e && e.detail) || {};
+    var payload = {
+      offer: d.offer || '',
+      slot: d.slot || '',
+      brand: d.brand || '',
+      source_page: d.page || pageId(),
+      affiliate_status: d.affiliate_status || ''
+    };
+    if (d.sub_id) payload.sub_id = String(d.sub_id).slice(0, 60);
+    track('affiliate_impression', payload);
   });
 })();
