@@ -217,6 +217,10 @@ def head_assets(t):
 
 
 def hero_preload(t):
+    # עמוד שכבר טוען מראש תמונת שער משלו (כמו המתכנן, עם גרסה קטנה לנייד) לא מקבל עוד אחת.
+    # preload כפול גרם לנייד להוריד גם את התמונה הגדולה, וה-LCP במתכנן הואט מ-2.7 ל-3.7 שניות.
+    if re.search(r'<link rel="preload" as="image"(?![^>]*data-gl-hero)[^>]*>', t):
+        return re.sub(r'\s*<link rel="preload" as="image"[^>]*data-gl-hero />', '', t)
     if 'data-gl-hero' in t:
         return t
     m = re.search(r"page-hero::before\s*\{[^}]*?url\('(images/[^']+\.webp)'\)", t, re.S)
