@@ -152,6 +152,13 @@ OFFICIAL_FREE = collections.OrderedDict([
 """
 GENERIC_COMMERCIAL = 'west-end-theatre'
 
+"""
+הקישור הכללי הוביל לעמוד האטרקציות של טיקטס, שהוא נכון לכל לונדון ולא
+למחזות. אוסף המופעים והתיאטראות הוא אותו ספק ואותו מנגנון שיוך, רק
+שהגולש נוחת על מה שהוא חיפש. אומת ב-9.12.2026.
+"""
+GENERIC_COMMERCIAL_URL = 'https://www.tiqets.com/en/london-attractions-c67458/shows-theatres-t2596/'
+
 INTERNAL_BY_ID = {}
 for _page, (_label, _ids) in INTERNAL_LINKS.items():
     for _pid in _ids:
@@ -284,7 +291,8 @@ def build_cta(pid, tour, problems):
         return {'label': label, 'href': url, 'custom': True, 'free': True}
 
     if pid == GENERIC_COMMERCIAL:
-        return {'label': 'כרטיסים ומחירים', 'offer': 'attractions_alt', 'href': OFFER_URL}
+        return {'label': 'כרטיסים ומחירים', 'offer': 'attractions_alt',
+                'href': GENERIC_COMMERCIAL_URL, 'deep': GENERIC_COMMERCIAL_URL}
 
     problems.append(pid + ': אינו מסווג באף קבוצת קישורים')
     return None
