@@ -8,6 +8,13 @@
   var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
   if (isStandalone) return;
 
+  /*
+    הכפתור הצף מוצג רק בדף הבית. בעמודי התוכן ובמתכנן הוא כיסה פקדים בנייד,
+    למשל את בחירת מספר הימים במתכנן. ההתקנה עדיין זמינה מתפריט הדפדפן.
+  */
+  var p = location.pathname.replace(/\/index(\.html)?$/, '/');
+  if (p !== '/') return;
+
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
   var dismissed = localStorage.getItem('golondon_install_dismissed_v2');
   var deferredPrompt = null;

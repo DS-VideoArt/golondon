@@ -394,20 +394,25 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Go London" />
-  <link rel="stylesheet" href="accessibility-widget.css" />
+  <link rel="stylesheet" href="accessibility-widget.css" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="accessibility-widget.css" /></noscript>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="theme-light.css?v=16" />
+  <link rel="stylesheet" href="chrome.css?v=1" />
+  <link rel="preload" as="image" href="images/posts/camden-market-arches-hero.webp" type="image/webp" fetchpriority="high" data-gl-hero />
 </head>
-<body>
+<body class="gl-shell">
 
-<nav class="navbar">
-  <a href="index.html" class="logo">
-    <img src="images/logo.png?v=2" alt="גו לונדון" class="logo-img" width="86" height="48" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-    <div class="logo-text-fallback"><span class="logo-go">GO</span><span class="logo-london">LONDON</span></div>
-    <span class="logo-slogan">המדריך הישראלי ללונדון</span>
-  </a>
-  <a href="index.html" class="back-btn"><i class="fas fa-arrow-right"></i> חזרה לדף הבית</a>
-</nav>
+<!-- gl-chrome:header -->
+<header class="gl-site">
+  <div class="gl-bar">
+    <a class="gl-logo" href="index.html" aria-label="גו לונדון, דף הבית"><img src="images/logo.png?v=2" alt="גו לונדון" width="72" height="40" /></a>
+    <nav class="gl-nav" aria-label="ניווט ראשי"><a href="planner.html">בונה המסלול</a><a href="guide-areas.html" aria-current="page">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav>
+    <div class="gl-tools"><form class="gl-search" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><a class="gl-cta" href="planner.html" data-gl-cta="shell_header">בנו מסלול</a><button type="button" class="gl-search-btn gl-menu-btn" aria-label="חיפוש באתר" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-search" aria-hidden="true"></i></button><button type="button" class="gl-menu-btn" aria-label="תפריט" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-bars" aria-hidden="true"></i></button></div>
+  </div>
+  <div class="gl-panel" id="gl-panel"><form class="gl-search gl-search-m" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><nav aria-label="ניווט ראשי בנייד"><a href="planner.html">בונה המסלול</a><a href="guide-areas.html" aria-current="page">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav><a class="gl-cta" href="planner.html" data-gl-cta="shell_menu">בנו מסלול</a></div>
+</header>
+<nav class="gl-crumbs" aria-label="פירורי לחם"><ol><li><a href="index.html">דף הבית</a></li><li><a href="guide-areas.html">אזורים בלונדון</a></li><li><span aria-current="page">קמדן</span></li></ol></nav>
+<!-- /gl-chrome:header -->
 
 <main>
 <div class="page-hero hero-photo">
@@ -423,9 +428,7 @@
   </div>
 </div>
 
-<div class="breadcrumb">
-  <a href="index.html">דף הבית</a> ← <a href="guide-areas.html">אזורים בלונדון</a> ← קמדן
-</div>
+
 
 <div class="content">
   <p class="freshness"><i class="fas fa-circle-check"></i> עודכן לאחרונה ב-8 בדצמבר 2026. פרטי ההליכה המלאה מליטל ונציה לקמדן, מנהרת Maida Hill והעקיפה דרך הרחוב נבדקו מול מסלול ההליכה הרשמי של Canal &amp; River Trust באותו יום</p>
@@ -714,6 +717,9 @@
     </div>
   </div>
 
+<!-- gl-chrome:next -->
+<section class="gl-next" aria-labelledby="gl-next-h"><h2 id="gl-next-h">ממשיכים לתכנן</h2><p class="sub">הצעדים שבאים בדרך כלל אחרי העמוד הזה</p><div class="gl-next-grid"><a class="gl-nc" href="planner.html?day=camden-market,stables-market,poppies-camden,camden-lock-bridge,regents-canal-towpath,primrose-hill,lemonia&amp;from=camden_next" data-gl-cta="shell_next_planner"><span class="k">כלי</span><span class="t">היום המוכן, ישר למתכנן</span><span class="d">כל המקומות של היום הזה כבר בפנים. משנים, מוסיפים ושומרים או משתפים.</span><span class="go">לפתיחת היום ←</span></a><a class="gl-nc" href="guide-areas.html" data-gl-cta="shell_next_hub"><span class="k">לפי אזור</span><span class="t">כל אזורי לונדון</span><span class="d">שנים עשר מדריכים באותו מבנה, כדי להשוות בין אזורים.</span><span class="go">לכל האזורים ←</span></a><a class="gl-nc" href="kosher-map.html" data-gl-cta="shell_next_article"><span class="k">אוכל כשר</span><span class="t">מפת הכשרות</span><span class="d">77 מקומות בהשגחה על מפה אחת, עם ניווט ישיר.</span><span class="go">למפה ←</span></a></div></section>
+<!-- /gl-chrome:next -->
   <div class="back-cta">
     <a href="guide-areas.html"><i class="fas fa-arrow-right"></i> חזרה לכל האזורים</a>
   </div>
@@ -754,5 +760,25 @@
   io.observe(v);
 })();
 </script>
+<!-- gl-chrome:footer -->
+<footer class="gl-foot">
+  <div class="in">
+    <div>
+      <img src="images/logo.png?v=2" alt="גו לונדון" width="86" height="48" loading="lazy" />
+      <p class="about">המדריך הישראלי ללונדון. מידע שנבדק מול מקורות רשמיים, עם תאריך בדיקה גלוי, וכלים לתכנון בעברית.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" rel="noopener" aria-label="פייסבוק"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/go.london.group/" target="_blank" rel="noopener" aria-label="אינסטגרם"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.tiktok.com/@golondon.il" target="_blank" rel="noopener" aria-label="טיקטוק"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div><h2>תכנון</h2><a href="planner.html">בונה המסלול</a><a href="london-by-month.html">לונדון לפי חודשים</a><a href="before-you-fly.html">לפני שטסים</a><a href="checklist.html">צ'קליסט</a><a href="guide-mistakes.html">טעויות נפוצות</a></div>
+    <div><h2>מדריכים</h2><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="guide-stay.html">לינה</a><a href="guide-kosher.html">אוכל כשר</a><a href="guide-kids.html">עם ילדים</a></div>
+    <div><h2>גו לונדון</h2><a href="about.html">אודות</a><a href="disclosure.html">גילוי נאות</a><a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" rel="noopener">הקהילה בפייסבוק</a><a href="contact.html">יצירת קשר</a><a href="search.html">חיפוש באתר</a></div>
+  </div>
+  <div class="legal"><span>© 2026 גו לונדון</span><a href="terms.html">תקנון</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a><a href="disclosure.html">גילוי נאות</a></div>
+</footer>
+<!-- /gl-chrome:footer -->
+<script src="chrome.js?v=1" defer></script>
 </body>
 </html>
