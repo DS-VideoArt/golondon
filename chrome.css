@@ -47,7 +47,7 @@
 /* פירורי לחם */
 .gl-crumbs { background: var(--gl-soft); border-bottom: 1px solid var(--gl-line); font: 500 14px Heebo, sans-serif; color: var(--gl-muted); direction: rtl; }
 .gl-crumbs ol { max-width: 1180px; margin: 0 auto; padding: 9px 20px; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.gl-crumbs li { display: flex; align-items: center; gap: 6px; }
+.gl-crumbs li { display: flex; align-items: center; gap: 6px; line-height: 21px; min-height: 21px; } /* גובה קבוע: בלי זה הפס גדל ב-4px כשהגופן נטען ודוחף את כל העמוד */
 .gl-crumbs li + li::before { content: "‹"; opacity: .55; }
 .gl-crumbs a { color: var(--gl-ink); text-decoration: none; }
 .gl-crumbs a:hover { text-decoration: underline; }
@@ -91,13 +91,23 @@ body.gl-shell .page-hero .meta, body.gl-shell .page-hero .meta * { color: rgba(2
 body.gl-home .hero {
   background:
     linear-gradient(180deg, rgba(10,20,40,0.25) 0%, rgba(10,20,40,0.28) 30%, rgba(10,20,40,0.5) 62%, rgba(10,20,40,0.72) 88%, #FAF9F6 100%),
-    image-set(url('images/home/hero-stpauls.webp') type('image/webp'), url('images/home/hero-stpauls.jpg') type('image/jpeg')) center 45% / cover no-repeat;
+    image-set(url('images/home/hero-stpauls-1280.webp') type('image/webp') 1x, url('images/home/hero-stpauls-2560.webp') type('image/webp') 2x,
+              url('images/home/hero-stpauls-1280.jpg') type('image/jpeg') 1x, url('images/home/hero-stpauls-2560.jpg') type('image/jpeg') 2x) center 45% / cover no-repeat;
+}
+@media (min-width: 1440px) {
+  body.gl-home .hero {
+    background-image:
+      linear-gradient(180deg, rgba(10,20,40,0.25) 0%, rgba(10,20,40,0.28) 30%, rgba(10,20,40,0.5) 62%, rgba(10,20,40,0.72) 88%, #FAF9F6 100%),
+      image-set(url('images/home/hero-stpauls-1920.webp') type('image/webp') 1x, url('images/home/hero-stpauls-2560.webp') type('image/webp') 2x,
+                url('images/home/hero-stpauls-1920.jpg') type('image/jpeg') 1x, url('images/home/hero-stpauls-2560.jpg') type('image/jpeg') 2x);
+  }
 }
 @media (max-width: 700px) {
   body.gl-home .hero {
     background:
       linear-gradient(180deg, rgba(10,20,40,0.3) 0%, rgba(10,20,40,0.35) 30%, rgba(10,20,40,0.58) 66%, rgba(10,20,40,0.76) 90%, #FAF9F6 100%),
-      image-set(url('images/home/hero-stpauls-mobile.webp') type('image/webp'), url('images/home/hero-stpauls-mobile.jpg') type('image/jpeg')) center 40% / cover no-repeat;
+      image-set(url('images/home/hero-stpauls-m-640.webp') type('image/webp') 1x, url('images/home/hero-stpauls-m-1080.webp') type('image/webp') 2x,
+                url('images/home/hero-stpauls-m-640.jpg') type('image/jpeg') 1x, url('images/home/hero-stpauls-m-1080.jpg') type('image/jpeg') 2x) center 40% / cover no-repeat;
   }
 }
 .gl-hero-credit { margin-top: 18px; font-size: 12px; color: rgba(255,255,255,.82); }

@@ -253,6 +253,20 @@
       בעמוד (כ-0.10 מתוך 0.16). עם רוחב קבוע הגובה לא משתנה. המראה אחרי הטעינה זהה.
     */
     .mode-tab i { flex: none; display: inline-block; width: 1.25em; overflow: hidden; text-align: center; }
+    /*
+      התווית של "סביבי" והגלישה לשתי שורות בנייד כתובות כאן מראש, ולא רק
+      ב-planner-nearby.js. קודם הלשונית נכתבה מחדש אחרי טעינת הנתונים,
+      ירדה לשורה שנייה ודחפה את הטופס. עכשיו הפריסה הראשונה היא הסופית.
+    */
+    .nb-tag { display: inline-block; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 50px;
+      background: rgba(220,38,38,.14); color: #B91C1C; margin-inline-start: 5px; vertical-align: middle; white-space: nowrap; }
+    .mode-tab.active .nb-tag { background: rgba(255,255,255,.24); color: #fff; }
+    @media (max-width: 560px) {
+      .mode-tabs { flex-wrap: wrap; }
+      .mode-tab { flex: 1 1 auto; min-width: 0; font-size: 13px; padding-inline: 10px; }
+      #tab-nearby { flex-basis: 100%; }
+      .nb-tag { font-size: 9.5px; padding: 2px 6px; }
+    }
 
     /* ההרכבה הידנית */
     .manual-intro {
@@ -724,7 +738,7 @@
   <meta name="apple-mobile-web-app-title" content="Go London" />
   <link rel="stylesheet" href="accessibility-widget.css" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="accessibility-widget.css" /></noscript>
   <link rel="stylesheet" href="theme-light.css?v=16" />
-  <link rel="stylesheet" href="chrome.css?v=1" />
+  <link rel="stylesheet" href="chrome.css?v=2" />
 </head>
 <body class="gl-shell">
 
@@ -756,7 +770,7 @@
       <i class="fas fa-hand-pointer"></i> אני מרכיב לבד
     </button>
     <button class="mode-tab" id="tab-nearby" type="button" role="tab" aria-selected="false" aria-controls="panel-nearby">
-      <i class="fas fa-location-crosshairs"></i> סביבי
+      <i class="fas fa-location-crosshairs"></i> סביבי <span class="nb-tag">כל לונדון על המפה</span>
     </button>
   </div>
 
@@ -767,31 +781,31 @@
     <div class="field">
       <label class="field-label" id="lbl-days">כמה ימים אתם בלונדון?</label>
       <span class="field-hint">לא כולל את יום הנחיתה אם הוא מגיע בערב</span>
-      <div class="chips" id="days" role="group" aria-labelledby="lbl-days"></div>
+      <div class="chips" id="days" role="group" aria-labelledby="lbl-days"><button type="button" class="chip chip-day" aria-pressed="false"><span>1</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>2</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>3</span></button><button type="button" class="chip chip-day" aria-pressed="true"><span>4</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>5</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>6</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>7+</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-interests">מה הכי מעניין אתכם?</label>
       <span class="field-hint">אפשר לבחור כמה, ואפשר גם לא לבחור כלום ולקבל מסלול מאוזן</span>
-      <div class="chips" id="interests" role="group" aria-labelledby="lbl-interests"></div>
+      <div class="chips" id="interests" role="group" aria-labelledby="lbl-interests"><button type="button" class="chip" aria-pressed="false"><span>🏛️</span><span>מוזיאונים ותרבות</span></button><button type="button" class="chip" aria-pressed="false"><span>👁️</span><span>נופים ותצפיות</span></button><button type="button" class="chip" aria-pressed="false"><span>👑</span><span>היסטוריה ומלוכה</span></button><button type="button" class="chip" aria-pressed="false"><span>🍽️</span><span>שווקים ואוכל</span></button><button type="button" class="chip" aria-pressed="false"><span>🌳</span><span>פארקים וטבע</span></button><button type="button" class="chip" aria-pressed="false"><span>🎨</span><span>רחוב ואמנות עכשווית</span></button><button type="button" class="chip" aria-pressed="false"><span>🧸</span><span>אטרקציות לילדים</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-who">מי נוסע?</label>
       <span class="field-hint">אם נוסעים עם ילדים, בחרו את טווחי הגיל הרלוונטיים. אפשר לבחור כמה. המסלול והמומלצות יתאימו את עצמם</span>
-      <div class="chips" id="who" role="group" aria-labelledby="lbl-who"></div>
+      <div class="chips" id="who" role="group" aria-labelledby="lbl-who"><button type="button" class="chip" aria-pressed="true"><span>🧑‍🤝‍🧑</span><span>מבוגרים בלבד</span></button><button type="button" class="chip" aria-pressed="false"><span>👶</span><span>תינוקות ופעוטות (עד גיל 4)</span></button><button type="button" class="chip" aria-pressed="false"><span>🧒</span><span>ילדים (5 עד 11)</span></button><button type="button" class="chip" aria-pressed="false"><span>🧑</span><span>נוער (12 עד 17)</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-stay">איפה אתם ישנים?</label>
       <span class="field-hint">לא חובה, אבל זה משנה את הסדר. היום הראשון יתחיל קרוב למלון, ולכל יום נסמן כמה נסיעה הוא דורש. עוד לא הזמנתם? נמליץ לכם על אזור בסוף</span>
-      <div class="chips" id="stay" role="group" aria-labelledby="lbl-stay"></div>
+      <div class="chips" id="stay" role="group" aria-labelledby="lbl-stay"><button type="button" class="chip" aria-pressed="true"><span>🤔</span><span>עוד לא יודעים</span></button><button type="button" class="chip" aria-pressed="false"><span>🏛️</span><span>וסטמינסטר ומרכז העיר</span></button><button type="button" class="chip" aria-pressed="false"><span>🌉</span><span>הגדה הדרומית</span></button><button type="button" class="chip" aria-pressed="false"><span>🏙️</span><span>הסיטי ומזרח</span></button><button type="button" class="chip" aria-pressed="false"><span>🎸</span><span>קמדן וצפון</span></button><button type="button" class="chip" aria-pressed="false"><span>🖌️</span><span>שורדיץ&#x27; ומזרח טרנדי</span></button><button type="button" class="chip" aria-pressed="false"><span>🎨</span><span>קנזינגטון ומערב</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-budget">מה גישת התקציב שלכם?</label>
       <span class="field-hint">בלונדון יש המון אטרקציות חינמיות ברמה גבוהה, כולל רוב המוזיאונים הגדולים</span>
-      <div class="chips" id="budget" role="group" aria-labelledby="lbl-budget"></div>
+      <div class="chips" id="budget" role="group" aria-labelledby="lbl-budget"><button type="button" class="chip" aria-pressed="false"><span>🪙</span><span>לחסוך כמה שאפשר</span></button><button type="button" class="chip" aria-pressed="true"><span>⚖️</span><span>מאוזן</span></button><button type="button" class="chip" aria-pressed="false"><span>✨</span><span>התקציב לא חוסם</span></button></div>
     </div>
 
     <button class="build-btn" id="build" type="button">
@@ -3391,6 +3405,6 @@
   <div class="legal"><span>© 2026 גו לונדון</span><a href="terms.html">תקנון</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a><a href="disclosure.html">גילוי נאות</a></div>
 </footer>
 <!-- /gl-chrome:footer -->
-<script src="chrome.js?v=1" defer></script>
+<script src="chrome.js?v=2" defer></script>
 </body>
 </html>

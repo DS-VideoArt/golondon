@@ -33,7 +33,7 @@ PILOT = [
     'planner.html',
 ]
 HOME = 'index.html'
-VER = '1'
+VER = '2'
 
 NAV = [
     ('planner.html', 'בונה המסלול', 'planner'),
@@ -318,15 +318,26 @@ def build_home():
     t = put_block(t, 'areas', sec, ins_areas)
 
     hero_credit = ('<p class="gl-hero-credit">צילום: קתדרלת סנט פול מגשר המילניום, Briefs4reskin, '
-                   '<a href="https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_from_the_Millennium_Bridge.jpg" target="_blank" rel="noopener">ויקישיתוף</a>, CC BY-SA 4.0</p>')
+                   '<a href="https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_from_the_Millennium_Bridge.jpg" target="_blank" rel="noopener">ויקישיתוף</a>, '
+                   '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.he" target="_blank" rel="noopener">CC BY-SA 4.0</a>, נחתך והוקטן</p>')
 
     def ins_credit(t, new):
         i = t.index('</ul>', t.index('id="home-trust"')) + len('</ul>')
         return t[:i] + '\n      ' + new + t[i:]
     t = put_block(t, 'hero-credit', hero_credit, ins_credit)
 
-    t = re.sub(r'<link rel="preload" as="image" href="images/home/hero-mobile\.webp"', '<link rel="preload" as="image" href="images/home/hero-stpauls-mobile.webp"', t)
-    t = re.sub(r'<link rel="preload" as="image" href="images/hero\.webp"', '<link rel="preload" as="image" href="images/home/hero-stpauls.webp"', t)
+    # תמונת השער: שלוש גרסאות לפי רוחב המסך ושתיים לפי צפיפות הפיקסלים. ה-preload תואם בדיוק
+    # ל-image-set שב-chrome.css, כדי שהדפדפן יוריד קובץ אחד בלבד.
+    t = re.sub(r'\n\s*<link rel="preload" as="image" href="images/(?:hero|home/hero-mobile|home/hero-stpauls[^"]*)\.webp"[^>]*/>', '', t)
+    pre = ('<link rel="preload" as="image" imagesrcset="images/home/hero-stpauls-m-640.webp 1x, images/home/hero-stpauls-m-1080.webp 2x" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />\n'
+           '  <link rel="preload" as="image" imagesrcset="images/home/hero-stpauls-1280.webp 1x, images/home/hero-stpauls-2560.webp 2x" type="image/webp" fetchpriority="high" media="(min-width: 701px) and (max-width: 1439px)" />\n'
+           '  <link rel="preload" as="image" imagesrcset="images/home/hero-stpauls-1920.webp 1x, images/home/hero-stpauls-2560.webp 2x" type="image/webp" fetchpriority="high" media="(min-width: 1440px)" />')
+    def ins_pre(t, new):
+        i = t.index('<link rel="preconnect"') if '<link rel="preconnect"' in t else t.index('<link rel="stylesheet"')
+        return t[:i] + new + '\n  ' + t[i:]
+    t = put_block(t, 'hero-preload', pre, ins_pre)
+    # תמונת השיתוף: אותו צילום מתועד, 1200 על 630
+    t = t.replace('https://golondon.co.il/images/hero.jpg', 'https://golondon.co.il/images/home/og-stpauls.jpg')
     t = head_assets(t)
     t = body_class(t, 'gl-home')
     open(HOME, 'w', encoding='utf-8').write(t)
