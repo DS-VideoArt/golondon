@@ -33,7 +33,7 @@ PILOT = [
     'planner.html',
 ]
 HOME = 'index.html'
-VER = '2'
+VER = '3'
 
 NAV = [
     ('planner.html', 'בונה המסלול', 'planner'),
