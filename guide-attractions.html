@@ -13,13 +13,13 @@
   <meta property="og:title" content="אטרקציות בלונדון: 92 דברים לעשות" />
   <meta property="og:description" content="92 אטרקציות מומלצות בלונדון: מוזיאונים, שווקים, פארקים, תצפיות, אתרים לילדים ומקומות בחינם, עם הסבר, מיקום וקישור להזמנה." />
   <meta property="og:url" content="https://golondon.co.il/guide-attractions" />
-  <meta property="og:image" content="https://golondon.co.il/images/cat-attractions.jpg" />
+  <meta property="og:image" content="https://golondon.co.il/images/cc/tower-bridge-dawn.jpg" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="גו לונדון" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="אטרקציות בלונדון: 92 דברים לעשות" />
   <meta name="twitter:description" content="92 אטרקציות מומלצות בלונדון: מוזיאונים, שווקים, פארקים, תצפיות, אתרים לילדים ומקומות בחינם, עם הסבר, מיקום וקישור להזמנה." />
-  <meta name="twitter:image" content="https://golondon.co.il/images/cat-attractions.jpg" />
+  <meta name="twitter:image" content="https://golondon.co.il/images/cc/tower-bridge-dawn.jpg" />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <style>
@@ -47,7 +47,8 @@
     .back-btn:hover { color: #fff; border-color: rgba(255,255,255,0.3); text-decoration: none; }
 
     .page-hero { position: relative; padding: 92px 24px 78px; text-align: center; overflow: hidden; }
-    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/cat-attractions.jpg') center 55% / cover no-repeat; background: image-set(url('images/cat-attractions.webp') type('image/webp'), url('images/cat-attractions.jpg') type('image/jpeg')) center 55% / cover no-repeat; z-index: 0; }
+    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/cc/tower-bridge-dawn.jpg') center 55% / cover no-repeat; background: image-set(url('images/cc/tower-bridge-dawn.webp') type('image/webp'), url('images/cc/tower-bridge-dawn.jpg') type('image/jpeg')) center 55% / cover no-repeat; z-index: 0; }
+    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/cc/tower-bridge-dawn-m.webp') type('image/webp'), url('images/cc/tower-bridge-dawn-m.jpg') type('image/jpeg')); } }
     .page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; }
     .page-hero > * { position: relative; z-index: 2; }
     .page-hero .tag { display: inline-block; background: rgba(255,255,255,0.15); padding: 6px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 16px; }
@@ -163,7 +164,8 @@
  ]
 }
 </script>
-  <link rel="preload" as="image" href="images/cat-attractions.webp" type="image/webp" fetchpriority="high" data-gl-hero />
+  <link rel="preload" as="image" href="images/cc/tower-bridge-dawn-m.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" data-gl-hero />
+  <link rel="preload" as="image" href="images/cc/tower-bridge-dawn.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" data-gl-hero />
 </head>
 <body class="gl-shell">
 
@@ -360,6 +362,9 @@
 
   <div id="cluster-articles" data-cluster-index="attractions"></div>
 
+<!-- gl-chrome:photo-credit -->
+<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: תמונת הפתיחה, גשר המגדלים <a href="https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg" target="_blank" rel="noopener">Fuzzypiggy</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+<!-- /gl-chrome:photo-credit -->
 <!-- gl-chrome:next -->
 <section class="gl-next" aria-labelledby="gl-next-h"><h2 id="gl-next-h">ממשיכים לתכנן</h2><p class="sub">הצעדים שבאים בדרך כלל אחרי העמוד הזה</p><div class="gl-next-grid"><a class="gl-nc" href="planner.html?from=shell_next" data-gl-cta="shell_next_planner"><span class="k">כלי</span><span class="t">בונים מסלול לפי ימים</span><span class="d">מסלול שמרכז כל יום באזור אחד, עם מפה לכל יום ושיתוף בקישור.</span><span class="go">לבונה המסלול ←</span></a><a class="gl-nc" href="guide-areas.html" data-gl-cta="shell_next_article"><span class="k">לפי אזור</span><span class="t">לונדון לפי אזורים</span><span class="d">שנים עשר אזורים, כל אחד יום שלם ברגל עם מסלול מוכן.</span><span class="go">לכל האזורים ←</span></a><a class="gl-nc" href="guide-attractions-free.html" data-gl-cta="shell_next_hub"><span class="k">בלי לשלם</span><span class="t">מה אפשר לעשות בחינם</span><span class="d">מוזיאונים, תצפיות ופארקים בלי דמי כניסה.</span><span class="go">לרשימה ←</span></a></div></section>
 <!-- /gl-chrome:next -->

@@ -219,15 +219,20 @@ def head_assets(t):
 def hero_preload(t):
     # עמוד שכבר טוען מראש תמונת שער משלו (כמו המתכנן, עם גרסה קטנה לנייד) לא מקבל עוד אחת.
     # preload כפול גרם לנייד להוריד גם את התמונה הגדולה, וה-LCP במתכנן הואט מ-2.7 ל-3.7 שניות.
+    t = re.sub(r'\s*<link rel="preload" as="image"[^>]*data-gl-hero />', '', t)
     if re.search(r'<link rel="preload" as="image"(?![^>]*data-gl-hero)[^>]*>', t):
-        return re.sub(r'\s*<link rel="preload" as="image"[^>]*data-gl-hero />', '', t)
-    if 'data-gl-hero' in t:
         return t
     m = re.search(r"page-hero::before\s*\{[^}]*?url\('(images/[^']+\.webp)'\)", t, re.S)
     if not m:
         return t
-    tag = '<link rel="preload" as="image" href="%s" type="image/webp" fetchpriority="high" data-gl-hero />' % m.group(1)
-    return t.replace('</head>', '  ' + tag + '\n</head>', 1)
+    mob = re.search(r"@media \(max-width: 700px\) \{ \.page-hero::before \{ background-image: image-set\(url\('(images/[^']+\.webp)'\)", t)
+    if mob:
+        tags = ('<link rel="preload" as="image" href="%s" type="image/webp" fetchpriority="high" media="(max-width: 700px)" data-gl-hero />\n'
+                '  <link rel="preload" as="image" href="%s" type="image/webp" fetchpriority="high" media="(min-width: 701px)" data-gl-hero />'
+                % (mob.group(1), m.group(1)))
+    else:
+        tags = '<link rel="preload" as="image" href="%s" type="image/webp" fetchpriority="high" data-gl-hero />' % m.group(1)
+    return t.replace('</head>', '  ' + tags + '\n</head>', 1)
 
 
 def body_class(t, cls):
@@ -240,6 +245,49 @@ def body_class(t, cls):
     else:
         new = attrs + ' class="%s"' % cls
     return t[:m.start()] + '<body%s>' % new + t[m.end():]
+
+
+# קרדיט לצילומים: כל תמונה בעמודי הניסוי מגיעה מ-images/cc/CREDITS.json,
+# עם קישור לקובץ בוויקישיתוף, שם הצלם והרישיון. אין בעמודים האלה תמונה בלי מקור מתועד.
+PAGE_PHOTOS = {
+    'guide-areas-camden.html': [('תמונת הפתיחה, קמדן לוק', 'camden-lock-hero'), ('שוק הסטייבלס', 'camden-stables-market'),
+                                ('הורס טאנל מרקט', 'camden-horse-tunnel-market'), ('האלקטריק בולרום', 'camden-electric-ballroom'),
+                                ('תעלת ריג׳נטס', 'camden-regents-canal'), ('קמדן היי סטריט', 'camden-high-street')],
+    'guide-winter-christmas.html': [('תמונת הפתיחה, רג׳נט סטריט', 'christmas-regent-street')],
+    'guide-transport-zones.html': [('תמונת הפתיחה, תחנת יוסטון', 'tube-euston-northern-line')],
+    'guide-attractions.html': [('תמונת הפתיחה, גשר המגדלים', 'tower-bridge-dawn')],
+    'planner.html': [('תמונת הפתיחה, גשר המגדלים מלמעלה', 'london-tower-bridge-aerial')],
+    'index.html': [('ינואר', 'month-january'), ('פברואר', 'month-february'), ('מרץ', 'month-march'), ('אפריל', 'month-april'),
+                   ('מאי', 'month-may'), ('יוני', 'month-june'), ('יולי', 'month-july'), ('אוגוסט', 'month-august'),
+                   ('ספטמבר', 'month-september'), ('אוקטובר', 'month-october'), ('נובמבר', 'month-november'), ('דצמבר', 'month-december'),
+                   ('כריסמס בקיו', 'kew-temperate-house'), ('ויינטר וונדרלנד', 'hyde-park-winter-wonderland'),
+                   ('בונה המסלול', 'tube-roundel-russell-square')],
+}
+
+
+def photo_credit_html(page):
+    reg = json.load(open('images/cc/CREDITS.json', encoding='utf-8'))['images']
+    parts = []
+    for label, key in PAGE_PHOTOS[page]:
+        c = reg[key]
+        parts.append('%s <a href="%s" target="_blank" rel="noopener">%s</a>, <a href="%s" target="_blank" rel="noopener">%s</a>'
+                     % (esc(label), esc(c['source']), esc(c['author']), esc(c['license_url']), esc(c['license'])))
+    return ('<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, '
+            'נחתכו והוקטנו: ' + '; '.join(parts) + '.</p>')
+
+
+def put_photo_credit(t, page):
+    if page not in PAGE_PHOTOS:
+        return t
+
+    def ins(t, new):
+        for mark in ('<!-- gl-chrome:next -->', '<div class="back-cta">', '</main>', '<!-- gl-chrome:footer -->', '<footer'):
+            i = t.find(mark)
+            if i >= 0:
+                line_start = t.rfind('\n', 0, i) + 1
+                return t[:line_start] + new + '\n' + t[line_start:]
+        raise SystemExit('%s: אין מקום לקרדיט' % page)
+    return put_block(t, 'photo-credit', photo_credit_html(page), ins)
 
 
 def build_page(page):
@@ -268,6 +316,7 @@ def build_page(page):
     def ins_foot(t, new):
         return t.replace('</body>', new + '\n</body>', 1)
     t = put_block(t, 'footer', FOOTER, ins_foot)
+    t = put_photo_credit(t, page)
     t = head_assets(t)
     t = hero_preload(t)
     t = body_class(t, 'gl-shell')
@@ -338,6 +387,7 @@ def build_home():
     t = put_block(t, 'hero-preload', pre, ins_pre)
     # תמונת השיתוף: אותו צילום מתועד, 1200 על 630
     t = t.replace('https://golondon.co.il/images/hero.jpg', 'https://golondon.co.il/images/home/og-stpauls.jpg')
+    t = put_photo_credit(t, HOME)
     t = head_assets(t)
     t = body_class(t, 'gl-home')
     open(HOME, 'w', encoding='utf-8').write(t)

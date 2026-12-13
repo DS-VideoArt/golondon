@@ -137,3 +137,7 @@ body.gl-home .gl-panel.open { max-height: calc(100vh - 110px); overflow-y: auto;
 .gl-credit { font-size: 12px; color: var(--gl-muted); margin: 10px 0 0; }
 @media (max-width: 900px) { .gl-ag { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gl-ac { aspect-ratio: 3 / 4; } .gl-ac .n { font-size: 17px; } .gl-ac .s { font-size: 13px; } }
 @media (prefers-reduced-motion: reduce) { .gl-ac img { transition: none; } .gl-ac:hover img { transform: none; } }
+
+/* קרדיט לצילומים בעמוד */
+.gl-photo-credit { max-width: 1180px; margin: 22px auto 8px; padding: 0 20px; font: 400 12.5px/1.7 Heebo, sans-serif; color: var(--gl-muted); direction: rtl; }
+.gl-photo-credit a { color: inherit; text-decoration: underline; }

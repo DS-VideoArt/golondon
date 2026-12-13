@@ -15,17 +15,17 @@
   <meta property="og:title" content="מסלול טיול בלונדון בהתאמה אישית בחינם" />
   <meta property="og:description" content="בנו בחינם מסלול טיול בלונדון לפי 3, 4, 5 או 7 ימים, תחומי עניין, ילדים וכשרות, עם חלוקה לאזורים, זמנים ותחנות רכבת." />
   <meta property="og:url" content="https://golondon.co.il/planner" />
-  <meta property="og:image" content="https://golondon.co.il/images/planner-hero.jpg" />
+  <meta property="og:image" content="https://golondon.co.il/images/cc/london-tower-bridge-aerial.jpg" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="גו לונדון" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="מסלול טיול בלונדון בהתאמה אישית בחינם" />
   <meta name="twitter:description" content="בנו בחינם מסלול טיול בלונדון לפי 3, 4, 5 או 7 ימים, תחומי עניין, ילדים וכשרות, עם חלוקה לאזורים, זמנים ותחנות רכבת." />
-  <meta name="twitter:image" content="https://golondon.co.il/images/planner-hero.jpg" />
+  <meta name="twitter:image" content="https://golondon.co.il/images/cc/london-tower-bridge-aerial.jpg" />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <!-- אותו תצלום, ב-WebP: 900 פיקסלים במובייל, 1600 במסך רחב. ה-media זהה לזה שב-.page-hero::before, בלי הורדה כפולה -->
-  <link rel="preload" as="image" href="images/planner-hero-900.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />
-  <link rel="preload" as="image" href="images/planner-hero.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" />
+  <link rel="preload" as="image" href="images/cc/london-tower-bridge-aerial-m.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />
+  <link rel="preload" as="image" href="images/cc/london-tower-bridge-aerial.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <script type="application/ld+json">
   {
@@ -67,9 +67,9 @@
 
     /* כותרת עמוד בפריסה מלאה: תצלום אווירי ברקע, שכבת כהות מדורגת, וטקסט קריא לחלוטין */
     .page-hero { position: relative; background: #0a0a1a; padding: 104px 24px 86px; text-align: center; overflow: hidden; }
-    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/planner-hero.jpg?v=2') center 45% / cover no-repeat; transform: scale(1.04); filter: saturate(1.04); z-index: 0; }
-    .page-hero::before { background-image: image-set(url('images/planner-hero.webp') type('image/webp'), url('images/planner-hero.jpg?v=2') type('image/jpeg')); }
-    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/planner-hero-900.webp') type('image/webp'), url('images/planner-hero.jpg?v=2') type('image/jpeg')); } }
+    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/cc/london-tower-bridge-aerial.jpg') center 45% / cover no-repeat; transform: scale(1.04); filter: saturate(1.04); z-index: 0; }
+    .page-hero::before { background-image: image-set(url('images/cc/london-tower-bridge-aerial.webp') type('image/webp'), url('images/cc/london-tower-bridge-aerial.jpg') type('image/jpeg')); }
+    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/cc/london-tower-bridge-aerial-m.webp') type('image/webp'), url('images/cc/london-tower-bridge-aerial-m.jpg') type('image/jpeg')); } }
     .page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1;
       background: linear-gradient(180deg, rgba(10,10,26,0.30) 0%, rgba(10,10,26,0.46) 45%, rgba(10,10,26,0.92) 100%),
                   linear-gradient(100deg, rgba(220,38,38,0.26) 0%, rgba(234,88,12,0.08) 55%, rgba(10,10,26,0) 100%); }
@@ -922,6 +922,9 @@
   <p class="data-credit">נתוני מיקום: © תורמי OpenStreetMap, ברישיון ODbL. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a></p>
 
 </div>
+<!-- gl-chrome:photo-credit -->
+<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: תמונת הפתיחה, גשר המגדלים מלמעלה <a href="https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_(193364893).jpeg" target="_blank" rel="noopener">Dronepicr</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</p>
+<!-- /gl-chrome:photo-credit -->
 </main>
 
 <div class="toast" id="toast"></div>

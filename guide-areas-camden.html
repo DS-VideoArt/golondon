@@ -12,13 +12,13 @@
   <meta property="og:title" content="קמדן בלונדון, המדריך המלא" />
   <meta property="og:description" content="חמישה שווקים, תעלה, מוזיקה ויום מושלם של שבע עצירות בצפון לונדון." />
   <meta property="og:url" content="https://golondon.co.il/guide-areas-camden" />
-  <meta property="og:image" content="https://golondon.co.il/images/posts/camden-market-arches-hero.jpg" />
+  <meta property="og:image" content="https://golondon.co.il/images/cc/camden-lock-hero.jpg" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="גו לונדון" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="קמדן בלונדון, המדריך המלא" />
   <meta name="twitter:description" content="חמישה שווקים, תעלה, מוזיקה ויום מושלם של שבע עצירות בצפון לונדון." />
-  <meta name="twitter:image" content="https://golondon.co.il/images/posts/camden-market-arches-hero.jpg" />
+  <meta name="twitter:image" content="https://golondon.co.il/images/cc/camden-lock-hero.jpg" />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
 {
@@ -38,7 +38,7 @@
   "url": "https://golondon.co.il"
  },
  "mainEntityOfPage": "https://golondon.co.il/guide-areas-camden",
- "image": "https://golondon.co.il/images/posts/camden-market-arches-hero.jpg",
+ "image": "https://golondon.co.il/images/cc/camden-lock-hero.jpg",
  "about": {
   "@type": "Place",
   "name": "Camden, London"
@@ -117,7 +117,8 @@
     .logo-slogan { font-size: 11px; font-weight: 600; direction: rtl; white-space: nowrap; border-right: 1px solid; padding-right: 10px; }
     .back-btn { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 8px; border: 1px solid; transition: all 0.2s; }
     .page-hero { position: relative; padding: 92px 24px 78px; text-align: center; overflow: hidden; }
-    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/posts/camden-market-arches-hero.jpg') center 55% / cover no-repeat; background: image-set(url('images/posts/camden-market-arches-hero.webp') type('image/webp'), url('images/posts/camden-market-arches-hero.jpg') type('image/jpeg')) center 55% / cover no-repeat; z-index: 0; }
+    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/cc/camden-lock-hero.jpg') center 55% / cover no-repeat; background: image-set(url('images/cc/camden-lock-hero.webp') type('image/webp'), url('images/cc/camden-lock-hero.jpg') type('image/jpeg')) center 55% / cover no-repeat; z-index: 0; }
+    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/cc/camden-lock-hero-m.webp') type('image/webp'), url('images/cc/camden-lock-hero-m.jpg') type('image/jpeg')); } }
     .page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; }
     .page-hero > * { position: relative; z-index: 2; }
     .page-hero .tag { display: inline-block; padding: 6px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 18px; }
@@ -398,7 +399,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="theme-light.css?v=16" />
   <link rel="stylesheet" href="chrome.css?v=2" />
-  <link rel="preload" as="image" href="images/posts/camden-market-arches-hero.webp" type="image/webp" fetchpriority="high" data-gl-hero />
+  <link rel="preload" as="image" href="images/cc/camden-lock-hero-m.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" data-gl-hero />
+  <link rel="preload" as="image" href="images/cc/camden-lock-hero.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" data-gl-hero />
 </head>
 <body class="gl-shell">
 
@@ -473,24 +475,14 @@
     <div class="qf"><span class="qf-e">⭐</span><span class="qf-t"><span class="qf-k">חזק במיוחד ב</span><span class="qf-v">שווקים, מוזיקה, אוכל רחוב</span></span></div>
   </div>
 
-  <div class="area-video">
-    <div class="area-video-h">🎥 רוצים לראות את האווירה?</div>
-    <p class="area-video-s">חמש שניות על תעלת ריג'נטס, במרחק דקה מהשוק. בלי קריינות, בלי מוזיקה.</p>
-    <div class="area-video-frame">
-      <video data-src="images/posts/camden-atmosphere.mp4"
-             poster="images/posts/camden-canal-narrowboat.jpg"
-             muted playsinline loop preload="none"
-             aria-label="סרטון אווירה קצר מתעלת ריג'נטס בקמדן"></video>
-    </div>
-  </div>
 
   <h2>מה הופך את קמדן לאזור כל כך מיוחד</h2>
   <figure class="sh-fig">
     <picture>
-      <source srcset="images/posts/camden-market-arches-hero.webp" type="image/webp" />
-      <img src="images/posts/camden-market-arches-hero.jpg" alt="מעבר בין דוכני שוק מתחת לקשתות לבנים בקמדן שבלונדון, עם חנויות בצבעים עזים משני הצדדים" class="sh-photo" width="1200" height="525" loading="lazy" />
+      <source srcset="images/cc/camden-stables-market.webp" type="image/webp" />
+      <img src="images/cc/camden-stables-market.jpg" alt="מעבר צפוף בין דוכני בגדים ומזכרות בשוק הסטייבלס בקמדן" class="sh-photo" width="1200" height="525" loading="lazy" />
     </picture>
-    <figcaption class="sh-cap">המעברים בין קשתות הלבנים. זה החלק שרוב האנשים מדמיינים כשאומרים שוק קמדן, והוא רק חלק אחד מתוך כמה.</figcaption>
+    <figcaption class="sh-cap">המעברים הצפופים של שוק הסטייבלס. זה החלק שרוב האנשים מדמיינים כשאומרים שוק קמדן, והוא רק חלק אחד מתוך כמה.</figcaption>
   </figure>
   <p>ארבעה דברים נפגשים בקמדן בתוך רבע שעה הליכה, ואף אחד מהם לבדו לא היה מספיק כדי להצדיק נסיעה. יחד הם עושים אזור.</p>
   <p><strong>השווקים.</strong> מה שנקרא בפי כולם שוק קמדן הוא בעצם כמה מתחמים נפרדים שגדלו זה לצד זה לאורך השנים, וכל אחד מהם נראה ומרגיש אחרת. אפשר לעבור ביניהם ברגל בכמה דקות ולא להבין שעברת בין ארבעה מקומות שונים.</p>
@@ -519,10 +511,10 @@
   <h2>🛍️ השווקים, ומה ההבדל ביניהם</h2>
   <figure class="sh-fig">
     <picture>
-      <source srcset="images/posts/camden-vintage-stall.webp" type="image/webp" />
-      <img src="images/posts/camden-vintage-stall.jpg" alt="מתלי בגדי וינטג' מתחת לגג זכוכית וברזל בשוק מקורה בלונדון" class="sh-photo" width="1200" height="525" loading="lazy" />
+      <source srcset="images/cc/camden-horse-tunnel-market.webp" type="image/webp" />
+      <img src="images/cc/camden-horse-tunnel-market.jpg" alt="שלט הכניסה להורס טאנל מרקט בשוק הסטייבלס בקמדן, עם תבליט של סוסים מעליו" class="sh-photo" width="1200" height="525" loading="lazy" />
     </picture>
-    <figcaption class="sh-cap">מתלי הווינטג' מתחת לגג הזכוכית. חלק ניכר מהמתחם מקורה, וזה מה שהופך אותו לתשובה של קמדן ליום גשום.</figcaption>
+    <figcaption class="sh-cap">הכניסה להורס טאנל מרקט, באורוות הסוסים הישנות. חלק ניכר מהמתחם מקורה, וזה מה שהופך אותו לתשובה של קמדן ליום גשום.</figcaption>
   </figure>
   <p>הטעות הנפוצה ביותר של מטיילים בקמדן היא להניח שיש כאן שוק אחד. יש כמה, הם צמודים זה לזה, ורק מי שיודע מה ההבדל ביניהם מנצל את הזמן נכון.</p>
   <h3>המתחם המרכזי</h3>
@@ -544,10 +536,10 @@
   <h2>🎵 המוזיקה, ולמה קמדן מזוהה איתה</h2>
   <figure class="sh-fig">
     <picture>
-      <source srcset="images/posts/camden-music-venue-night.webp" type="image/webp" />
-      <img src="images/posts/camden-music-venue-night.jpg" alt="אולם הופעות קטן בבניין לבנים עם קהל צפוף מול במה מוארת" class="sh-photo" width="1200" height="525" loading="lazy" />
+      <source srcset="images/cc/camden-electric-ballroom.webp" type="image/webp" />
+      <img src="images/cc/camden-electric-ballroom.jpg" alt="החזית של האלקטריק בולרום ברחוב קמדן היי סטריט" class="sh-photo" width="1200" height="525" loading="lazy" />
     </picture>
-    <figcaption class="sh-cap">אולם הופעות בגודל בינוני, בדיוק סוג המקום שקמדן מלאה בו. הקהל קרוב לבמה, וההופעה נגמרת מוקדם מספיק כדי לתפוס תחתית.</figcaption>
+    <figcaption class="sh-cap">האלקטריק בולרום, אולם בגודל בינוני ליד תחנת קמדן טאון, בדיוק סוג המקום שקמדן מלאה בו. הקהל קרוב לבמה, וההופעה נגמרת מוקדם מספיק כדי לתפוס תחתית.</figcaption>
   </figure>
   <p>הצפיפות של אולמות ההופעות כאן היא לא צירוף מקרים, אבל היא גם לא סיפור שאפשר לספר בכמה מילים בלי לפשט אותו. מה שכן אפשר לומר בוודאות: בטווח הליכה של פחות מקילומטר יש ארבעה אולמות פעילים בגדלים שונים, וזה מצב נדיר בלונדון.</p>
   <h3>הראונדהאוס</h3>
@@ -563,10 +555,10 @@
   <h2>🚶 התעלה, ההליכה שרוב המטיילים מפספסים</h2>
   <figure class="sh-fig">
     <picture>
-      <source srcset="images/posts/camden-canal-sunset.webp" type="image/webp" />
-      <img src="images/posts/camden-canal-sunset.jpg" alt="שביל הליכה לאורך תעלה בלונדון עם סירות צרות מעוגנות, מתחת לגשר לבנים בשעת שקיעה" class="sh-photo" width="1200" height="525" loading="lazy" />
+      <source srcset="images/cc/camden-regents-canal.webp" type="image/webp" />
+      <img src="images/cc/camden-regents-canal.jpg" alt="תעלת ריג׳נטס בקמדן, עם שביל ההליכה לאורך המים" class="sh-photo" width="1200" height="525" loading="lazy" />
     </picture>
-    <figcaption class="sh-cap">שביל התעלה מערבה מקמדן. מאתיים מטר מהשוק, ואחוז זעיר מהמבקרים מגיע לכאן.</figcaption>
+    <figcaption class="sh-cap">שביל תעלת ריג׳נטס בקמדן. מאתיים מטר מהשוק, ואחוז זעיר מהמבקרים מגיע לכאן.</figcaption>
   </figure>
   <p>זה החלק שהופך יום בקמדן ליום שלם במקום לשעתיים בשוק. תעלת ריג'נטס עוברת ממש בגב המתחם, ומשם יוצא שביל הליכה רציף לאורך המים.</p>
   <p>ההליכה מערבה לוקחת בערך ארבעים דקות עד לקצה של ריג'נטס פארק, והיא עוברת לצד גן החיות, שחלק ממנו נראה מהשביל. אין מדרגות בדרך, אין צמתים, ואין רעש. אפשר גם ללכת מזרחה לכיוון קינגס קרוס, וזו הליכה של בערך אותו זמן באופי אחר לגמרי, יותר עירונית ופחות ירוקה.</p>
@@ -583,10 +575,10 @@
   <h2>🍴 איפה אוכלים</h2>
   <figure class="sh-fig">
     <picture>
-      <source srcset="images/posts/camden-cafe-interior.webp" type="image/webp" />
-      <img src="images/posts/camden-cafe-interior.jpg" alt="פנים בית קפה עצמאי בלונדון עם שולחנות עץ, צמחים וחלון גדול לרחוב" class="sh-photo" width="1200" height="525" loading="lazy" />
+      <source srcset="images/cc/camden-high-street.webp" type="image/webp" />
+      <img src="images/cc/camden-high-street.jpg" alt="חזיתות חנויות צבעוניות עם קישוטים גדולים ברחוב קמדן היי סטריט" class="sh-photo" width="1200" height="525" loading="lazy" />
     </picture>
-    <figcaption class="sh-cap">בית קפה שכונתי במרחק דקות מהשוק. קמדן היא לא בירת הקפה של לונדון, אבל מי שיוצא מהציר המרכזי מוצא מקומות שקטים.</figcaption>
+    <figcaption class="sh-cap">החזיתות הצבעוניות של קמדן היי סטריט. קמדן היא לא בירת הקפה של לונדון, אבל מי שיוצא מהציר המרכזי לרחובות הצדדיים מוצא מקומות שקטים.</figcaption>
   </figure>
   <p>האוכל בקמדן מתחלק לשניים, וכדאי לדעת מראש מה מחפשים.</p>
   <p><strong>דוכני השוק</strong> הם הסיפור המרכזי. ריכוז אוכל רחוב מכל העולם, מנות בין שבע לשתים עשרה ליש"ט בערך, ואפשר לאכול בעמידה או למצוא מקום ישיבה בחלק המקורה. זו הדרך הזולה והמהירה, והיא גם חלק מהחוויה.</p>
@@ -717,6 +709,9 @@
     </div>
   </div>
 
+<!-- gl-chrome:photo-credit -->
+<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: תמונת הפתיחה, קמדן לוק <a href="https://commons.wikimedia.org/wiki/File:Camden_Lock3.JPG" target="_blank" rel="noopener">MaryG90</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; שוק הסטייבלס <a href="https://commons.wikimedia.org/wiki/File:London_,_Camden_-_Stables_Market_-_geograph.org.uk_-_2047369.jpg" target="_blank" rel="noopener">Lewis Clarke</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; הורס טאנל מרקט <a href="https://commons.wikimedia.org/wiki/File:The_Horse_Tunnels_Market_-_Camden_-_geograph.org.uk_-_2805546.jpg" target="_blank" rel="noopener">Christine Westerback</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; האלקטריק בולרום <a href="https://commons.wikimedia.org/wiki/File:Electric_Ballroom,_Camden_Town,_3_June_2011.jpg" target="_blank" rel="noopener">Mark Ahsmann</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; תעלת ריג׳נטס <a href="https://commons.wikimedia.org/wiki/File:Camden_Lock_Regent%27s_Canal_0887.JPG" target="_blank" rel="noopener">Clem Rutter, Rochester, Kent</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; קמדן היי סטריט <a href="https://commons.wikimedia.org/wiki/File:Tattoo_shops_in_Camden_High_Street_-_geograph.org.uk_-_2556472.jpg" target="_blank" rel="noopener">Roger Davies</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>.</p>
+<!-- /gl-chrome:photo-credit -->
 <!-- gl-chrome:next -->
 <section class="gl-next" aria-labelledby="gl-next-h"><h2 id="gl-next-h">ממשיכים לתכנן</h2><p class="sub">הצעדים שבאים בדרך כלל אחרי העמוד הזה</p><div class="gl-next-grid"><a class="gl-nc" href="planner.html?day=camden-market,stables-market,poppies-camden,camden-lock-bridge,regents-canal-towpath,primrose-hill,lemonia&amp;from=camden_next" data-gl-cta="shell_next_planner"><span class="k">כלי</span><span class="t">היום המוכן, ישר למתכנן</span><span class="d">כל המקומות של היום הזה כבר בפנים. משנים, מוסיפים ושומרים או משתפים.</span><span class="go">לפתיחת היום ←</span></a><a class="gl-nc" href="guide-areas.html" data-gl-cta="shell_next_hub"><span class="k">לפי אזור</span><span class="t">כל אזורי לונדון</span><span class="d">שנים עשר מדריכים באותו מבנה, כדי להשוות בין אזורים.</span><span class="go">לכל האזורים ←</span></a><a class="gl-nc" href="kosher-map.html" data-gl-cta="shell_next_article"><span class="k">אוכל כשר</span><span class="t">מפת הכשרות</span><span class="d">77 מקומות בהשגחה על מפה אחת, עם ניווט ישיר.</span><span class="go">למפה ←</span></a></div></section>
 <!-- /gl-chrome:next -->
