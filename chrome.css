@@ -110,7 +110,7 @@ body.gl-home .hero {
                 url('images/home/hero-stpauls-m-640.jpg') type('image/jpeg') 1x, url('images/home/hero-stpauls-m-1080.jpg') type('image/jpeg') 2x) center 40% / cover no-repeat;
   }
 }
-.gl-hero-credit { margin-top: 18px; font-size: 12px; color: rgba(255,255,255,.82); }
+.gl-hero-credit { display: inline-block; margin-top: 18px; font-size: 12px; line-height: 1.5; color: rgba(255,255,255,.9); background: rgba(10,20,40,.62); padding: 4px 10px; border-radius: 8px; }
 .gl-hero-credit a { color: #fff; text-decoration: underline; white-space: nowrap; }
 /* בדף הבית יש פס עליון קבוע בגובה 38px, ולכן הכותרת קבועה מתחתיו כמו הכותרת הקודמת */
 body.gl-home .gl-site { position: fixed; top: 38px; right: 0; left: 0; }
