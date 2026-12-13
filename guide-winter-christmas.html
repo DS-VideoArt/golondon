@@ -14,13 +14,13 @@
   <meta property="og:title" content="כריסמס בלונדון 2026: תאריכים, שווקים ומה פתוח בחג" />
   <meta property="og:description" content="כריסמס בלונדון 2026: האורות נדלקים מתחילת נובמבר, קובנט גארדן מ-12 בנובמבר, ויינטר וונדרלנד מ-19 בנובמבר, מה סגור ב-25 בדצמבר, ומה חייבים להזמין מראש." />
   <meta property="og:url" content="https://golondon.co.il/guide-winter-christmas" />
-  <meta property="og:image" content="https://golondon.co.il/images/winter-christmas.jpg" />
+  <meta property="og:image" content="https://golondon.co.il/images/cc/christmas-regent-street.jpg" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="גו לונדון" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="כריסמס בלונדון 2026: תאריכים, שווקים ומה פתוח בחג" />
   <meta name="twitter:description" content="כריסמס בלונדון 2026: האורות נדלקים מתחילת נובמבר, קובנט גארדן מ-12 בנובמבר, ויינטר וונדרלנד מ-19 בנובמבר, מה סגור ב-25 בדצמבר, ומה חייבים להזמין מראש." />
-  <meta name="twitter:image" content="https://golondon.co.il/images/winter-christmas.jpg" />
+  <meta name="twitter:image" content="https://golondon.co.il/images/cc/christmas-regent-street.jpg" />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <script type="application/ld+json">
@@ -31,7 +31,7 @@
  "datePublished": "2026-08-15",
  "dateModified": "2026-12-13",
  "inLanguage": "he",
- "image": "https://golondon.co.il/images/winter-christmas.jpg",
+ "image": "https://golondon.co.il/images/cc/christmas-regent-street.jpg",
  "author": {
   "@type": "Organization",
   "name": "גו לונדון"
@@ -71,7 +71,8 @@
     .logo-slogan { font-size: 11px; font-weight: 600; direction: rtl; white-space: nowrap; border-right: 1px solid; padding-right: 10px; }
     .back-btn { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 8px; border: 1px solid; transition: all 0.2s; }
     .page-hero { position: relative; padding: 92px 24px 78px; text-align: center; overflow: hidden; }
-    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/winter-christmas.jpg') center 55% / cover no-repeat; background: image-set(url('images/winter-christmas.webp') type('image/webp'), url('images/winter-christmas.jpg') type('image/jpeg')) center 55% / cover no-repeat; z-index: 0; }
+    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/cc/christmas-regent-street.jpg') center 55% / cover no-repeat; background: image-set(url('images/cc/christmas-regent-street.webp') type('image/webp'), url('images/cc/christmas-regent-street.jpg') type('image/jpeg')) center 55% / cover no-repeat; z-index: 0; }
+    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/cc/christmas-regent-street-m.webp') type('image/webp'), url('images/cc/christmas-regent-street-m.jpg') type('image/jpeg')); } }
     .page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; }
     .page-hero > * { position: relative; z-index: 2; }
     .page-hero .tag { display: inline-block; padding: 6px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 18px; }
@@ -132,19 +133,25 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Go London" />
-  <link rel="stylesheet" href="accessibility-widget.css" />
+  <link rel="stylesheet" href="accessibility-widget.css" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="accessibility-widget.css" /></noscript>
   <link rel="stylesheet" href="theme-light.css?v=16" />
+  <link rel="stylesheet" href="chrome.css?v=4" />
+  <link rel="preload" as="image" href="images/cc/christmas-regent-street-m.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" data-gl-hero />
+  <link rel="preload" as="image" href="images/cc/christmas-regent-street.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" data-gl-hero />
 </head>
-<body>
+<body class="gl-shell">
 
-<nav class="navbar">
-  <a href="index.html" class="logo">
-    <img src="images/logo.png?v=2" alt="גו לונדון" class="logo-img" width="86" height="48" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-    <div class="logo-text-fallback"><span class="logo-go">GO</span><span class="logo-london">LONDON</span></div>
-    <span class="logo-slogan">המדריך הישראלי ללונדון</span>
-  </a>
-  <a href="index.html" class="back-btn"><i class="fas fa-arrow-right"></i> חזרה לדף הבית</a>
-</nav>
+<!-- gl-chrome:header -->
+<header class="gl-site">
+  <div class="gl-bar">
+    <a class="gl-logo" href="index.html" aria-label="גו לונדון, דף הבית"><img src="images/logo.png?v=2" alt="גו לונדון" width="72" height="40" /></a>
+    <nav class="gl-nav" aria-label="ניווט ראשי"><a href="planner.html">בונה המסלול</a><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html" aria-current="page">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav>
+    <div class="gl-tools"><form class="gl-search" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><a class="gl-cta" href="planner.html" data-gl-cta="shell_header">בנו מסלול</a><button type="button" class="gl-search-btn gl-menu-btn" aria-label="חיפוש באתר" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-search" aria-hidden="true"></i></button><button type="button" class="gl-menu-btn" aria-label="תפריט" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-bars" aria-hidden="true"></i></button></div>
+  </div>
+  <div class="gl-panel" id="gl-panel"><form class="gl-search gl-search-m" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><nav aria-label="ניווט ראשי בנייד"><a href="planner.html">בונה המסלול</a><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html" aria-current="page">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav><a class="gl-cta" href="planner.html" data-gl-cta="shell_menu">בנו מסלול</a></div>
+</header>
+<nav class="gl-crumbs" aria-label="פירורי לחם"><ol><li><a href="index.html">דף הבית</a></li><li><a href="guide-winter.html">לונדון בחורף</a></li><li><span aria-current="page">כריסמס בלונדון</span></li></ol></nav>
+<!-- /gl-chrome:header -->
 
 <main>
 <div class="page-hero hero-photo">
@@ -154,7 +161,7 @@
   <div class="meta"><span><i class="far fa-clock"></i> 6 דקות קריאה</span></div>
 </div>
 
-<div class="breadcrumb"><a href="index.html">דף הבית</a> ← <a href="guide-winter.html">לונדון בחורף</a> ← כריסמס בלונדון</div>
+
 
 <div class="content">
   <p class="freshness"><i class="fas fa-circle-check"></i> עודכן ב-10 באוקטובר 2026, עם מועדי 2026 מהאתרים הרשמיים</p>
@@ -287,6 +294,12 @@
     </ul>
   </div>
 
+<!-- gl-chrome:photo-credit -->
+<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: תמונת הפתיחה, רג׳נט סטריט <a href="https://commons.wikimedia.org/wiki/File:Christmas_lights_in_Regent_Street_2025_-_geograph.org.uk_-_8214152.jpg" target="_blank" rel="noopener">Marathon</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>.</p>
+<!-- /gl-chrome:photo-credit -->
+<!-- gl-chrome:next -->
+<section class="gl-next" aria-labelledby="gl-next-h"><h2 id="gl-next-h">ממשיכים לתכנן</h2><p class="sub">הצעדים שבאים בדרך כלל אחרי העמוד הזה</p><div class="gl-next-grid"><a class="gl-nc" href="planner.html?from=shell_next" data-gl-cta="shell_next_planner"><span class="k">כלי</span><span class="t">בונים מסלול לפי ימים</span><span class="d">מסלול שמרכז כל יום באזור אחד, עם מפה לכל יום ושיתוף בקישור.</span><span class="go">לבונה המסלול ←</span></a><a class="gl-nc" href="guide-winter-hanukkah.html" data-gl-cta="shell_next_article"><span class="k">המדריך הבא</span><span class="t">חנוכה בלונדון, איך הקהילה חוגגת</span><span class="d">הדלקת הנרות הפומבית בטרפלגר סקוור, בתי הכנסת שעורכים אירועי קהילה, ואיך זה מרגיש לחגוג חנוכה הרחק מהבית.</span><span class="go">לקריאה ←</span></a><a class="gl-nc" href="guide-winter.html" data-gl-cta="shell_next_hub"><span class="k">כל הנושא</span><span class="t">לונדון בחורף</span><span class="d">כל המדריכים בנושא הזה, במקום אחד.</span><span class="go">למדריך הראשי ←</span></a></div></section>
+<!-- /gl-chrome:next -->
   <div class="back-cta">
     <a href="guide-winter.html"><i class="fas fa-arrow-right"></i> חזרה למדריך לונדון בחורף</a>
   </div>
@@ -294,7 +307,7 @@
 </main>
 
 <script src="accessibility-widget.js?v=2" defer></script>
-<script src="install-prompt.js" defer></script>
+<script src="install-prompt.js?v=2" defer></script>
 <script src="affiliate.js?v=4" defer></script>
 <script src="community-ask.js?v=4" defer></script>
 <script src="trip-tray.js?v=8" defer></script>
@@ -303,6 +316,26 @@
 <script src="auto-link-places.js?v=5" defer></script>
 <script src="analytics.js?v=5" defer></script>
 <script src="journal-offer-card.js?v=4" defer></script>
-<script src="toc.js?v=2" defer></script>
+<script src="toc.js?v=3" defer></script>
+<!-- gl-chrome:footer -->
+<footer class="gl-foot">
+  <div class="in">
+    <div>
+      <img src="images/logo.png?v=2" alt="גו לונדון" width="86" height="48" loading="lazy" />
+      <p class="about">המדריך הישראלי ללונדון. מידע שנבדק מול מקורות רשמיים, עם תאריך בדיקה גלוי, וכלים לתכנון בעברית.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" rel="noopener" aria-label="פייסבוק"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/go.london.group/" target="_blank" rel="noopener" aria-label="אינסטגרם"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.tiktok.com/@golondon.il" target="_blank" rel="noopener" aria-label="טיקטוק"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div><h2>תכנון</h2><a href="planner.html">בונה המסלול</a><a href="london-by-month.html">לונדון לפי חודשים</a><a href="before-you-fly.html">לפני שטסים</a><a href="checklist.html">צ'קליסט</a><a href="guide-mistakes.html">טעויות נפוצות</a></div>
+    <div><h2>מדריכים</h2><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="guide-stay.html">לינה</a><a href="guide-kosher.html">אוכל כשר</a><a href="guide-kids.html">עם ילדים</a></div>
+    <div><h2>גו לונדון</h2><a href="about.html">אודות</a><a href="disclosure.html">גילוי נאות</a><a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" rel="noopener">הקהילה בפייסבוק</a><a href="contact.html">יצירת קשר</a><a href="search.html">חיפוש באתר</a></div>
+  </div>
+  <div class="legal"><span>© 2026 גו לונדון</span><a href="terms.html">תקנון</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a><a href="disclosure.html">גילוי נאות</a></div>
+</footer>
+<!-- /gl-chrome:footer -->
+<script src="chrome.js?v=4" defer></script>
 </body>
 </html>

@@ -57,6 +57,8 @@ def body_text(html):
     """טקסט נקי מגוף העמוד, לחיפוש בתוך התוכן ולא רק בכותרת"""
     m = re.search(r'<div class="content">(.*?)</div>\s*</main>', html, re.S)
     chunk = m.group(1) if m else html
+    # המעטפת האחידה (build_chrome.py) היא ניווט ולא תוכן, ולכן לא נכנסת לאינדקס
+    chunk = re.sub(r'<!-- gl-chrome:(\w[\w-]*) -->.*?<!-- /gl-chrome:\1 -->', ' ', chunk, flags=re.S)
     chunk = re.sub(r'<script.*?</script>', ' ', chunk, flags=re.S)
     chunk = re.sub(r'<style.*?</style>', ' ', chunk, flags=re.S)
     chunk = re.sub(r'<[^>]+>', ' ', chunk)
