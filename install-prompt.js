@@ -9,11 +9,13 @@
   if (isStandalone) return;
 
   /*
-    הכפתור הצף מוצג רק בדף הבית. בעמודי התוכן ובמתכנן הוא כיסה פקדים בנייד,
-    למשל את בחירת מספר הימים במתכנן. ההתקנה עדיין זמינה מתפריט הדפדפן.
+    בעמודי המעטפת החדשה (body.gl-shell) הכפתור הצף מוצג רק בדף הבית.
+    בעמודי התוכן ובמתכנן הוא כיסה פקדים בנייד, למשל את בחירת מספר הימים
+    במתכנן. ההתקנה עדיין זמינה מתפריט הדפדפן. בשאר האתר, שעוד לא עבר
+    למעטפת, ההתנהגות לא השתנתה.
   */
   var p = location.pathname.replace(/\/index(\.html)?$/, '/');
-  if (p !== '/') return;
+  if (p !== '/' && document.body && document.body.classList.contains('gl-shell')) return;
 
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
   var dismissed = localStorage.getItem('golondon_install_dismissed_v2');
