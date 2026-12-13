@@ -259,6 +259,13 @@ def item_html(it, show_day_link=True):
         '<a href="%s" target="_blank" rel="noopener nofollow">%s</a>' % (html.escape(s['url']), html.escape(s['name']))
         for s in it.get('sources', []))
     src = '<p class="wn-src"><strong>מקור:</strong> %s</p>' % srcs if srcs else ''
+    # תמונה מ-images/cc: קרדיט לצלם ולרישיון, מתוך רישום הזכויות (images/cc/CREDITS.json)
+    m = re.match(r'images/cc/(.+?)(?:-m|-\d+)?\.(?:jpg|jpeg|webp|png)$', it.get('image', ''))
+    if m:
+        c = json.load(open('images/cc/CREDITS.json', encoding='utf-8'))['images'][m.group(1)]
+        src += ('<p class="wn-src">צילום: <a href="%s" target="_blank" rel="noopener">%s</a>, '
+                '<a href="%s" target="_blank" rel="noopener">%s</a>, מוויקישיתוף</p>'
+                % (html.escape(c['source']), html.escape(c['author']), html.escape(c['license_url']), html.escape(c['license'])))
 
     full = ''
     if it.get('standalone'):

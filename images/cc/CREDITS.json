@@ -1,213 +1,253 @@
 {
- "_מה_זה": "רישום זכויות לכל תמונה בתיקייה images/cc. כל התמונות מוויקישיתוף, ברישיונות קריאייטיב קומונס, ונחתכו והוקטנו לאתר. הרישום נבדק מול ה-API של ויקישיתוף ב-13 בדצמבר 2026.",
- "images": {
-  "month-january": {
-   "commons_file": "File:Frosty morning at Bushy Park 2025-01-11.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Frosty_morning_at_Bushy_Park_2025-01-11.jpg",
-   "author": "mendhak",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-february": {
-   "commons_file": "File:London, China Town -- 2016 -- 4874.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:London,_China_Town_--_2016_--_4874.jpg",
-   "author": "Dietmar Rabich",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-march": {
-   "commons_file": "File:Daffodils in St James's Park - geograph.org.uk - 2862648.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Daffodils_in_St_James%27s_Park_-_geograph.org.uk_-_2862648.jpg",
-   "author": "Marathon",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-april": {
-   "commons_file": "File:Cherry blossom and playground, Eltham Park South - geograph.org.uk - 3936577.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Cherry_blossom_and_playground,_Eltham_Park_South_-_geograph.org.uk_-_3936577.jpg",
-   "author": "Marathon",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-may": {
-   "commons_file": "File:Wisteria arbour, Grove House - geograph.org.uk - 3973897.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Wisteria_arbour,_Grove_House_-_geograph.org.uk_-_3973897.jpg",
-   "author": "Mark Percy",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-june": {
-   "commons_file": "File:Soldiers Trooping the Colour, 16th June 2007.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Soldiers_Trooping_the_Colour,_16th_June_2007.jpg",
-   "author": "Jon",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-july": {
-   "commons_file": "File:London Royal Albert Hall-20130715-RM-175400.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:London_Royal_Albert_Hall-20130715-RM-175400.jpg",
-   "author": "Reinhold Möller",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-august": {
-   "commons_file": "File:Notting Hill Carnival 2014 (2).JPG",
-   "source": "https://commons.wikimedia.org/wiki/File:Notting_Hill_Carnival_2014_(2).JPG",
-   "author": "David Sedlecký",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-september": {
-   "commons_file": "File:Triton Fountain, Regent's Park, March 2024 02.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Triton_Fountain,_Regent%27s_Park,_March_2024_02.jpg",
-   "author": "Mike Peel (www.mikepeel.net)",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-october": {
-   "commons_file": "File:Red Deer Cervus Elaphus in Richmond Park 2024 02.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Red_Deer_Cervus_Elaphus_in_Richmond_Park_2024_02.jpg",
-   "author": "Julian Herzog",
-   "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-november": {
-   "commons_file": "File:The Lord Mayor's Show - geograph.org.uk - 2958914.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Lord_Mayor%27s_Show_-_geograph.org.uk_-_2958914.jpg",
-   "author": "Colin Smith",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "month-december": {
-   "commons_file": "File:Busy Covent Garden with Christmas tree 2023-12-17.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_with_Christmas_tree_2023-12-17.jpg",
-   "author": "Matt Brown",
-   "license": "CC BY 2.0",
-   "license_url": "https://creativecommons.org/licenses/by/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "kew-temperate-house": {
-   "commons_file": "File:At Royal Botanic Gardens, Kew 2024 255.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:At_Royal_Botanic_Gardens,_Kew_2024_255.jpg",
-   "author": "Mike Peel (www.mikepeel.net)",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "hyde-park-winter-wonderland": {
-   "commons_file": "File:Hyde Park Winter Wonderland 2011 - 37.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Hyde_Park_Winter_Wonderland_2011_-_37.jpg",
-   "author": "Garry Knight",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "tube-roundel-russell-square": {
-   "commons_file": "File:London MMB N5 Russell Square.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:London_MMB_N5_Russell_Square.jpg",
-   "author": "mattbuck",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "camden-lock-hero": {
-   "commons_file": "File:Camden Lock3.JPG",
-   "source": "https://commons.wikimedia.org/wiki/File:Camden_Lock3.JPG",
-   "author": "MaryG90",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "camden-stables-market": {
-   "commons_file": "File:London , Camden - Stables Market - geograph.org.uk - 2047369.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:London_,_Camden_-_Stables_Market_-_geograph.org.uk_-_2047369.jpg",
-   "author": "Lewis Clarke",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "camden-horse-tunnel-market": {
-   "commons_file": "File:The Horse Tunnels Market - Camden - geograph.org.uk - 2805546.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Horse_Tunnels_Market_-_Camden_-_geograph.org.uk_-_2805546.jpg",
-   "author": "Christine Westerback",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "camden-electric-ballroom": {
-   "commons_file": "File:Electric Ballroom, Camden Town, 3 June 2011.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Electric_Ballroom,_Camden_Town,_3_June_2011.jpg",
-   "author": "Mark Ahsmann",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "camden-regents-canal": {
-   "commons_file": "File:Camden Lock Regent's Canal 0887.JPG",
-   "source": "https://commons.wikimedia.org/wiki/File:Camden_Lock_Regent%27s_Canal_0887.JPG",
-   "author": "Clem Rutter, Rochester, Kent",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "camden-high-street": {
-   "commons_file": "File:Tattoo shops in Camden High Street - geograph.org.uk - 2556472.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Tattoo_shops_in_Camden_High_Street_-_geograph.org.uk_-_2556472.jpg",
-   "author": "Roger Davies",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "christmas-regent-street": {
-   "commons_file": "File:Christmas lights in Regent Street 2025 - geograph.org.uk - 8214152.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Christmas_lights_in_Regent_Street_2025_-_geograph.org.uk_-_8214152.jpg",
-   "author": "Marathon",
-   "license": "CC BY-SA 2.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "tube-euston-northern-line": {
-   "commons_file": "File:Euston station MMB 67 1995-stock.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Euston_station_MMB_67_1995-stock.jpg",
-   "author": "mattbuck",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "tower-bridge-dawn": {
-   "commons_file": "File:Tower Bridge at Dawn.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
-   "author": "Fuzzypiggy",
-   "license": "CC BY-SA 3.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "london-tower-bridge-aerial": {
-   "commons_file": "File:London Tower Bridge (193364893).jpeg",
-   "source": "https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_(193364893).jpeg",
-   "author": "Dronepicr",
-   "license": "CC BY 3.0",
-   "license_url": "https://creativecommons.org/licenses/by/3.0/",
-   "changes": "נחתך והוקטן"
-  },
-  "home/hero-stpauls": {
-   "commons_file": "File:St Paul's Cathedral from the Millennium Bridge.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_from_the_Millennium_Bridge.jpg",
-   "author": "Briefs4reskin",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "changes": "נחתך והוקטן"
+  "_מה_זה": "רישום זכויות לכל תמונה בתיקייה images/cc. כל התמונות מוויקישיתוף, ברישיונות קריאייטיב קומונס, ונחתכו והוקטנו לאתר. הרישום נבדק מול ה-API של ויקישיתוף ב-13 בדצמבר 2026.",
+  "images": {
+    "month-january": {
+      "commons_file": "File:Frosty morning at Bushy Park 2025-01-11.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Frosty_morning_at_Bushy_Park_2025-01-11.jpg",
+      "author": "mendhak",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-february": {
+      "commons_file": "File:London, China Town -- 2016 -- 4874.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London,_China_Town_--_2016_--_4874.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-march": {
+      "commons_file": "File:Daffodils in St James's Park - geograph.org.uk - 2862648.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Daffodils_in_St_James%27s_Park_-_geograph.org.uk_-_2862648.jpg",
+      "author": "Marathon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-april": {
+      "commons_file": "File:Cherry blossom and playground, Eltham Park South - geograph.org.uk - 3936577.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cherry_blossom_and_playground,_Eltham_Park_South_-_geograph.org.uk_-_3936577.jpg",
+      "author": "Marathon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-may": {
+      "commons_file": "File:Wisteria arbour, Grove House - geograph.org.uk - 3973897.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wisteria_arbour,_Grove_House_-_geograph.org.uk_-_3973897.jpg",
+      "author": "Mark Percy",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-june": {
+      "commons_file": "File:Soldiers Trooping the Colour, 16th June 2007.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Soldiers_Trooping_the_Colour,_16th_June_2007.jpg",
+      "author": "Jon",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-july": {
+      "commons_file": "File:London Royal Albert Hall-20130715-RM-175400.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Royal_Albert_Hall-20130715-RM-175400.jpg",
+      "author": "Reinhold Möller",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-august": {
+      "commons_file": "File:Notting Hill Carnival 2014 (2).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Notting_Hill_Carnival_2014_(2).JPG",
+      "author": "David Sedlecký",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-september": {
+      "commons_file": "File:Triton Fountain, Regent's Park, March 2024 02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Triton_Fountain,_Regent%27s_Park,_March_2024_02.jpg",
+      "author": "Mike Peel (www.mikepeel.net)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-october": {
+      "commons_file": "File:Red Deer Cervus Elaphus in Richmond Park 2024 02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Deer_Cervus_Elaphus_in_Richmond_Park_2024_02.jpg",
+      "author": "Julian Herzog",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-november": {
+      "commons_file": "File:The Lord Mayor's Show - geograph.org.uk - 2958914.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Lord_Mayor%27s_Show_-_geograph.org.uk_-_2958914.jpg",
+      "author": "Colin Smith",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "month-december": {
+      "commons_file": "File:Busy Covent Garden with Christmas tree 2023-12-17.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_with_Christmas_tree_2023-12-17.jpg",
+      "author": "Matt Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "kew-temperate-house": {
+      "commons_file": "File:At Royal Botanic Gardens, Kew 2024 255.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:At_Royal_Botanic_Gardens,_Kew_2024_255.jpg",
+      "author": "Mike Peel (www.mikepeel.net)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "hyde-park-winter-wonderland": {
+      "commons_file": "File:Hyde Park Winter Wonderland 2011 - 37.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyde_Park_Winter_Wonderland_2011_-_37.jpg",
+      "author": "Garry Knight",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "tube-roundel-russell-square": {
+      "commons_file": "File:London MMB N5 Russell Square.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_MMB_N5_Russell_Square.jpg",
+      "author": "mattbuck",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "camden-lock-hero": {
+      "commons_file": "File:Camden Lock3.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Camden_Lock3.JPG",
+      "author": "MaryG90",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "camden-stables-market": {
+      "commons_file": "File:London , Camden - Stables Market - geograph.org.uk - 2047369.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_,_Camden_-_Stables_Market_-_geograph.org.uk_-_2047369.jpg",
+      "author": "Lewis Clarke",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "camden-horse-tunnel-market": {
+      "commons_file": "File:The Horse Tunnels Market - Camden - geograph.org.uk - 2805546.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Horse_Tunnels_Market_-_Camden_-_geograph.org.uk_-_2805546.jpg",
+      "author": "Christine Westerback",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "camden-electric-ballroom": {
+      "commons_file": "File:Electric Ballroom, Camden Town, 3 June 2011.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Ballroom,_Camden_Town,_3_June_2011.jpg",
+      "author": "Mark Ahsmann",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "camden-regents-canal": {
+      "commons_file": "File:Camden Lock Regent's Canal 0887.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Camden_Lock_Regent%27s_Canal_0887.JPG",
+      "author": "Clem Rutter, Rochester, Kent",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "camden-high-street": {
+      "commons_file": "File:Tattoo shops in Camden High Street - geograph.org.uk - 2556472.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tattoo_shops_in_Camden_High_Street_-_geograph.org.uk_-_2556472.jpg",
+      "author": "Roger Davies",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "christmas-regent-street": {
+      "commons_file": "File:Christmas lights in Regent Street 2025 - geograph.org.uk - 8214152.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Christmas_lights_in_Regent_Street_2025_-_geograph.org.uk_-_8214152.jpg",
+      "author": "Marathon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "tube-euston-northern-line": {
+      "commons_file": "File:Euston station MMB 67 1995-stock.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Euston_station_MMB_67_1995-stock.jpg",
+      "author": "mattbuck",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "tower-bridge-dawn": {
+      "commons_file": "File:Tower Bridge at Dawn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+      "author": "Fuzzypiggy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "london-tower-bridge-aerial": {
+      "commons_file": "File:London Tower Bridge (193364893).jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_(193364893).jpeg",
+      "author": "Dronepicr",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "home/hero-stpauls": {
+      "commons_file": "File:St Paul's Cathedral from the Millennium Bridge.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_from_the_Millennium_Bridge.jpg",
+      "author": "Briefs4reskin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "posts/covent-garden-piazza-hall": {
+      "commons_file": "File:East Piazza, Covent Garden.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:East_Piazza,_Covent_Garden.jpg",
+      "author": "Ray in Manila",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "posts/southbank-london-eye": {
+      "commons_file": "File:London Eye and County Hall, River Thames - geograph.org.uk - 3321315.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Eye_and_County_Hall,_River_Thames_-_geograph.org.uk_-_3321315.jpg",
+      "author": "David Anstiss",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "posts/city-tower-bridge": {
+      "commons_file": "File:Tower Bridge from Tower Wharf, London.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_Tower_Wharf,_London.jpg",
+      "author": "The wub",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "posts/notting-hill-portobello-market": {
+      "commons_file": "File:Portobello Road Market - 2025-06-14.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portobello_Road_Market_-_2025-06-14.jpg",
+      "author": "Bex Walton",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "נחתך והוקטן"
+    },
+    "posts/hampstead-parliament-hill-card": {
+      "commons_file": "File:London from Parliament Hill.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London_from_Parliament_Hill.jpg",
+      "author": "Donnchadh H",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "נחתך והוקטן"
+    }
   }
- }
 }

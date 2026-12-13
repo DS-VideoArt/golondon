@@ -325,11 +325,11 @@ def build_page(page):
 
 # דף הבית: רק אזורים עם צילום שזכויות השימוש בו מתועדות בעמוד המדריך עצמו
 HOME_AREAS = [
-    ('guide-areas-covent-garden.html', 'images/posts/covent-garden-piazza-hall', 'קובנט גארדן', 'אולם השוק, אמני רחוב ובית האופרה, חצי יום ברגל.', 'Ray in Manila, CC BY 2.0'),
-    ('guide-areas-southbank.html', 'images/posts/southbank-london-eye', 'הגדה הדרומית ובורו', 'מהלונדון איי לטייט מודרן ולשוק בורו, ההליכה הראשונה של כל טיול.', 'David Anstiss, CC BY-SA 2.0'),
-    ('guide-areas-the-city.html', 'images/posts/city-tower-bridge', 'הסיטי ומצודת לונדון', 'סנט פול, שתי תצפיות חינם, המצודה וגשר המגדלים.', 'The wub, CC BY-SA 4.0'),
-    ('guide-areas-notting-hill.html', 'images/posts/notting-hill-portobello-market', 'נוטינג היל', 'שוק פורטובלו לפי ימים והרחובות הצבעוניים.', 'Bex Walton, CC BY 4.0'),
-    ('guide-areas-hampstead.html', 'images/posts/hampstead-parliament-hill-card', 'המפסטד', 'הכפר על הגבעה, ההית׳ והתצפית מפרלמנט היל.', 'Donnchadh H, CC BY 2.0'),
+    ('guide-areas-covent-garden.html', 'images/posts/covent-garden-piazza-hall', 'קובנט גארדן', 'אולם השוק, אמני רחוב ובית האופרה, חצי יום ברגל.', 'posts/covent-garden-piazza-hall'),
+    ('guide-areas-southbank.html', 'images/posts/southbank-london-eye', 'הגדה הדרומית ובורו', 'מהלונדון איי לטייט מודרן ולשוק בורו, ההליכה הראשונה של כל טיול.', 'posts/southbank-london-eye'),
+    ('guide-areas-the-city.html', 'images/posts/city-tower-bridge', 'הסיטי ומצודת לונדון', 'סנט פול, שתי תצפיות חינם, המצודה וגשר המגדלים.', 'posts/city-tower-bridge'),
+    ('guide-areas-notting-hill.html', 'images/posts/notting-hill-portobello-market', 'נוטינג היל', 'שוק פורטובלו לפי ימים והרחובות הצבעוניים.', 'posts/notting-hill-portobello-market'),
+    ('guide-areas-hampstead.html', 'images/posts/hampstead-parliament-hill-card', 'המפסטד', 'הכפר על הגבעה, ההית׳ והתצפית מפרלמנט היל.', 'posts/hampstead-parliament-hill-card'),
 ]
 
 
@@ -352,13 +352,16 @@ def build_home():
     cards += ('<a class="gl-ac gl-ac-all" href="guide-areas.html" data-gl-cta="home_area_all"><span class="tx">'
               '<span class="n">כל 12 האזורים</span><span class="s">שורדיץ׳, קמדן, ווסטמינסטר, קנזינגטון ועוד, כל אחד יום שלם ברגל.</span>'
               '<span class="go">לכל האזורים ←</span></span></a>')
-    credits = '; '.join('%s: %s' % (n, c) for h, img, n, d, c in HOME_AREAS)
+    reg = json.load(open('images/cc/CREDITS.json', encoding='utf-8'))['images']
+    credits = '; '.join('%s <a href="%s" target="_blank" rel="noopener">%s</a>, <a href="%s" target="_blank" rel="noopener">%s</a>'
+                        % (esc(n), esc(reg[c]['source']), esc(reg[c]['author']), esc(reg[c]['license_url']), esc(reg[c]['license']))
+                        for h, img, n, d, c in HOME_AREAS)
     sec = ('<section class="gl-areas" aria-labelledby="gl-areas-h">\n'
            '  <div class="hd"><div><h2 id="gl-areas-h">לונדון לפי אזורים</h2>'
            '<p>בוחרים אזור ומקבלים יום שלם ברגל: מה לראות, איפה לאכול ומסלול מוכן.</p></div>'
            '<a class="all" href="guide-areas.html">כל האזורים ←</a></div>\n'
            '  <div class="gl-ag">%s</div>\n'
-           '  <p class="gl-credit">צילומים מוויקישיתוף, ברישיונות קריאייטיב קומונס: %s. הקרדיט המלא והקישור למקור בכל מדריך.</p>\n'
+           '  <p class="gl-credit">צילומים מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: %s.</p>\n'
            '</section>') % (cards, credits)
 
     def ins_areas(t, new):
