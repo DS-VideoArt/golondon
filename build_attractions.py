@@ -442,9 +442,13 @@ def main():
                     ('offer', 'attractions_alt'),
                     ('deep', tq['product_url']),
                     ('href', tq['product_url']),
-                    ('note', 'קישור שותפים ל־Tiqets. לפני התשלום בדקו שהמוצר, השעה והמחיר מתאימים לתאריך שלכם.'),
+                    # הגילוי ("קישור שותפים" ומשפט העמלה) מוצג פעם אחת בתיבה, על ידי place-info.js
+                    # ו-affiliate.js לפי סוג הקישור. ההערה לא חוזרת עליו (ההחלטה מ-15.10.2026, גל 2א).
+                    ('note', 'לפני התשלום בדקו שהמוצר, השעה והמחיר מתאימים לתאריך שלכם.'),
                     ('checked', tq.get('checked', '')),
                 ])
+            if 'extra' in entry and 'קישור שותפים' in entry['extra'].get('note', ''):
+                raise SystemExit('%s: הגילוי מוצג בתיבה עצמה, אין לחזור עליו בהערה' % pid)
             info[pid] = entry
 
             if free and not partly:
