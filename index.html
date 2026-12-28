@@ -14,13 +14,18 @@
   <meta property="og:title" content="לונדון למטייל הישראלי: מדריך ותכנון טיול" />
   <meta property="og:description" content="מתכננים טיול ללונדון? מדריך ישראלי עם מסלולים לפי ימים, 92 אטרקציות, תחבורה, אזורי לינה, אוכל כשר, מפת כשרות ועדכונים לפי חודש." />
   <meta property="og:url" content="https://golondon.co.il/" />
-  <meta property="og:image" content="https://golondon.co.il/images/hero.jpg" />
+  <meta property="og:image" content="https://golondon.co.il/images/home/og-stpauls.jpg" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="גו לונדון" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="לונדון למטייל הישראלי: מדריך ותכנון טיול" />
   <meta name="twitter:description" content="מתכננים טיול ללונדון? מדריך ישראלי עם מסלולים לפי ימים, 92 אטרקציות, תחבורה, אזורי לינה, אוכל כשר, מפת כשרות ועדכונים לפי חודש." />
-  <meta name="twitter:image" content="https://golondon.co.il/images/hero.jpg" />
+  <meta name="twitter:image" content="https://golondon.co.il/images/home/og-stpauls.jpg" />
+  <!-- gl-chrome:hero-preload -->
+<link rel="preload" as="image" imagesrcset="images/home/hero-stpauls-m-640.webp 1x, images/home/hero-stpauls-m-1080.webp 2x" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />
+  <link rel="preload" as="image" imagesrcset="images/home/hero-stpauls-1280.webp 1x, images/home/hero-stpauls-2560.webp 2x" type="image/webp" fetchpriority="high" media="(min-width: 701px) and (max-width: 1439px)" />
+  <link rel="preload" as="image" imagesrcset="images/home/hero-stpauls-1920.webp 1x, images/home/hero-stpauls-2560.webp 2x" type="image/webp" fetchpriority="high" media="(min-width: 1440px)" />
+<!-- /gl-chrome:hero-preload -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!--
@@ -33,8 +38,6 @@
     ה-type חיוני: דפדפן שלא תומך ב-webp מתעלם מהטעינה המוקדמת
     ומוריד את קובץ ה-jpg דרך גיליון הסגנון, בלי הורדה כפולה.
   -->
-  <link rel="preload" as="image" href="images/home/hero-mobile.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />
-  <link rel="preload" as="image" href="images/hero.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="style.css?v=9" />
@@ -78,10 +81,12 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Go London" />
-  <link rel="stylesheet" href="accessibility-widget.css" />
+  <link rel="stylesheet" href="accessibility-widget.css" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="accessibility-widget.css" /></noscript>
   <link rel="stylesheet" href="theme-light.css?v=16" />
+  <link rel="stylesheet" href="chrome.css?v=4" />
+  
 </head>
-<body>
+<body class="gl-home">
   <a class="skip-link" href="#main-content">דילוג לתוכן הראשי</a>
 
   <!-- פס מידע חי -->
@@ -109,44 +114,16 @@
   </div>
 
   <!-- ניווט עליון -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <div class="logo">
-        <img src="images/logo.png?v=2" alt="גו לונדון" class="logo-img" width="86" height="48" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-        <div class="logo-text-fallback">
-          <span class="logo-go">GO</span><span class="logo-london">LONDON</span>
-        </div>
-        <span class="logo-slogan">המדריך הישראלי ללונדון</span>
-      </div>
-      <nav class="nav-links">
-        <a href="#categories">נושאים</a>
-        <a href="planner.html">בונה המסלול</a>
-        <a href="before-you-fly.html">לפני שטסים</a>
-        <a href="london-by-month.html">לפי חודשים</a>
-        <a href="#community">קהילה</a>
-        <a href="kosher-map.html" style="color:#4ade80;font-weight:800">🗺️ מפת כשרות</a>
-        <a href="search.html" class="nav-search" aria-label="חיפוש באתר" title="חיפוש באתר"><i class="fas fa-search"></i></a>
-      </nav>
-      <a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" class="btn btn-primary nav-cta">
-        <i class="fab fa-facebook"></i> הצטרפו לקבוצה
-      </a>
-      <button class="burger" id="burger" aria-label="תפריט">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="search.html">🔍 חיפוש באתר</a>
-      <a href="#categories">נושאים</a>
-      <a href="planner.html">בונה המסלול</a>
-      <a href="before-you-fly.html">🧳 לפני שטסים</a>
-      <a href="london-by-month.html">📅 לונדון לפי חודשים</a>
-      <a href="#community">קהילה</a>
-      <a href="kosher-map.html" style="color:#4ade80;font-weight:800">🗺️ מפת כשרות</a>
-      <a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" class="btn btn-primary">
-        <i class="fab fa-facebook"></i> הצטרפו לקבוצה
-      </a>
-    </div>
-  </header>
+  <!-- gl-chrome:header -->
+<header class="gl-site">
+  <div class="gl-bar">
+    <a class="gl-logo" href="index.html" aria-label="גו לונדון, דף הבית"><img src="images/logo.png?v=2" alt="גו לונדון" width="72" height="40" /></a>
+    <nav class="gl-nav" aria-label="ניווט ראשי"><a href="planner.html">בונה המסלול</a><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav>
+    <div class="gl-tools"><form class="gl-search" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><a class="gl-cta" href="planner.html" data-gl-cta="shell_header">בנו מסלול</a><button type="button" class="gl-search-btn gl-menu-btn" aria-label="חיפוש באתר" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-search" aria-hidden="true"></i></button><button type="button" class="gl-menu-btn" aria-label="תפריט" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-bars" aria-hidden="true"></i></button></div>
+  </div>
+  <div class="gl-panel" id="gl-panel"><form class="gl-search gl-search-m" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><nav aria-label="ניווט ראשי בנייד"><a href="planner.html">בונה המסלול</a><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav><a class="gl-cta" href="planner.html" data-gl-cta="shell_menu">בנו מסלול</a></div>
+</header>
+<!-- /gl-chrome:header -->
 
   <main id="main-content" tabindex="-1">
 
@@ -183,6 +160,9 @@
         <li><i class="fas fa-check" aria-hidden="true"></i> מידע שנבדק ומתעדכן</li>
         <li><i class="fas fa-check" aria-hidden="true"></i> בעברית, למטיילים ישראלים</li>
       </ul>
+      <!-- gl-chrome:hero-credit -->
+<p class="gl-hero-credit">צילום: קתדרלת סנט פול מגשר המילניום, Briefs4reskin, <a href="https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_from_the_Millennium_Bridge.jpg" target="_blank" rel="noopener">ויקישיתוף</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.he" target="_blank" rel="noopener">CC BY-SA 4.0</a>, נחתך והוקטן</p>
+<!-- /gl-chrome:hero-credit -->
     </div>
   </section>
 
@@ -233,13 +213,21 @@
   </section>
 
   <!-- בונה המסלול: מה מקבלים -->
+  <!-- gl-chrome:areas -->
+<section class="gl-areas" aria-labelledby="gl-areas-h">
+  <div class="hd"><div><h2 id="gl-areas-h">לונדון לפי אזורים</h2><p>בוחרים אזור ומקבלים יום שלם ברגל: מה לראות, איפה לאכול ומסלול מוכן.</p></div><a class="all" href="guide-areas.html">כל האזורים ←</a></div>
+  <div class="gl-ag"><a class="gl-ac" href="guide-areas-covent-garden.html" data-gl-cta="home_area"><picture><source srcset="images/posts/covent-garden-piazza-hall.webp" type="image/webp" /><img src="images/posts/covent-garden-piazza-hall.jpg" alt="" loading="lazy" width="600" height="750" /></picture><span class="tx"><span class="n">קובנט גארדן</span><span class="s">אולם השוק, אמני רחוב ובית האופרה, חצי יום ברגל.</span></span></a><a class="gl-ac" href="guide-areas-southbank.html" data-gl-cta="home_area"><picture><source srcset="images/posts/southbank-london-eye.webp" type="image/webp" /><img src="images/posts/southbank-london-eye.jpg" alt="" loading="lazy" width="600" height="750" /></picture><span class="tx"><span class="n">הגדה הדרומית ובורו</span><span class="s">מהלונדון איי לטייט מודרן ולשוק בורו, ההליכה הראשונה של כל טיול.</span></span></a><a class="gl-ac" href="guide-areas-the-city.html" data-gl-cta="home_area"><picture><source srcset="images/posts/city-tower-bridge.webp" type="image/webp" /><img src="images/posts/city-tower-bridge.jpg" alt="" loading="lazy" width="600" height="750" /></picture><span class="tx"><span class="n">הסיטי ומצודת לונדון</span><span class="s">סנט פול, שתי תצפיות חינם, המצודה וגשר המגדלים.</span></span></a><a class="gl-ac" href="guide-areas-notting-hill.html" data-gl-cta="home_area"><picture><source srcset="images/posts/notting-hill-portobello-market.webp" type="image/webp" /><img src="images/posts/notting-hill-portobello-market.jpg" alt="" loading="lazy" width="600" height="750" /></picture><span class="tx"><span class="n">נוטינג היל</span><span class="s">שוק פורטובלו לפי ימים והרחובות הצבעוניים.</span></span></a><a class="gl-ac" href="guide-areas-hampstead.html" data-gl-cta="home_area"><picture><source srcset="images/posts/hampstead-parliament-hill-card.webp" type="image/webp" /><img src="images/posts/hampstead-parliament-hill-card.jpg" alt="" loading="lazy" width="600" height="750" /></picture><span class="tx"><span class="n">המפסטד</span><span class="s">הכפר על הגבעה, ההית׳ והתצפית מפרלמנט היל.</span></span></a><a class="gl-ac gl-ac-all" href="guide-areas.html" data-gl-cta="home_area_all"><span class="tx"><span class="n">כל 12 האזורים</span><span class="s">שורדיץ׳, קמדן, ווסטמינסטר, קנזינגטון ועוד, כל אחד יום שלם ברגל.</span><span class="go">לכל האזורים ←</span></span></a></div>
+  <p class="gl-credit">צילומים מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: קובנט גארדן <a href="https://commons.wikimedia.org/wiki/File:East_Piazza,_Covent_Garden.jpg" target="_blank" rel="noopener">Ray in Manila</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; הגדה הדרומית ובורו <a href="https://commons.wikimedia.org/wiki/File:London_Eye_and_County_Hall,_River_Thames_-_geograph.org.uk_-_3321315.jpg" target="_blank" rel="noopener">David Anstiss</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; הסיטי ומצודת לונדון <a href="https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_Tower_Wharf,_London.jpg" target="_blank" rel="noopener">The wub</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; נוטינג היל <a href="https://commons.wikimedia.org/wiki/File:Portobello_Road_Market_-_2025-06-14.jpg" target="_blank" rel="noopener">Bex Walton</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; המפסטד <a href="https://commons.wikimedia.org/wiki/File:London_from_Parliament_Hill.jpg" target="_blank" rel="noopener">Donnchadh H</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>.</p>
+</section>
+<!-- /gl-chrome:areas -->
+
   <section class="home-planner" id="home-planner" data-hcta-component="planner_preview" aria-labelledby="home-planner-h">
     <div class="container">
       <div class="hp-card">
         <div class="hp-photo">
           <picture>
-            <source srcset="images/why-planner.webp" type="image/webp">
-            <img src="images/why-planner.jpg" alt="" width="900" height="600" loading="lazy" decoding="async">
+            <source srcset="images/cc/tube-roundel-russell-square.webp" type="image/webp">
+            <img src="images/cc/tube-roundel-russell-square.jpg" alt="" width="900" height="600" loading="lazy" decoding="async">
           </picture>
         </div>
         <div class="hp-body">
@@ -270,18 +258,18 @@
         <p class="ms-now">לונדון החודש: <a href="london-by-month.html" data-now="cur"><span data-now-name>מזג אוויר ואירועים</span></a>, והחודש הבא: <a href="london-by-month.html" data-now="next"><span data-now-name>מה להזמין מראש</span></a></p>
       </div>
       <ul class="hm-grid">
-        <li><a class="hm-card" href="london-january.html"><picture><source type="image/avif" srcset="images/home/month-january-320.avif 320w, images/home/month-january-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-january-320.webp 320w, images/home/month-january-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-january-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">ינואר</span><span class="hm-temp">3 עד 8°</span></span></a></li>
-        <li><a class="hm-card" href="london-february.html"><picture><source type="image/avif" srcset="images/home/month-february-320.avif 320w, images/home/month-february-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-february-320.webp 320w, images/home/month-february-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-february-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">פברואר</span><span class="hm-temp">3 עד 9°</span></span></a></li>
-        <li><a class="hm-card" href="london-march.html"><picture><source type="image/avif" srcset="images/home/month-march-320.avif 320w, images/home/month-march-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-march-320.webp 320w, images/home/month-march-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-march-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">מרץ</span><span class="hm-temp">3 עד 10°</span></span></a></li>
-        <li><a class="hm-card" href="london-april.html"><picture><source type="image/avif" srcset="images/home/month-april-320.avif 320w, images/home/month-april-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-april-320.webp 320w, images/home/month-april-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-april-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">אפריל</span><span class="hm-temp">5 עד 13°</span></span></a></li>
-        <li><a class="hm-card" href="london-may.html"><picture><source type="image/avif" srcset="images/home/month-may-320.avif 320w, images/home/month-may-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-may-320.webp 320w, images/home/month-may-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-may-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">מאי</span><span class="hm-temp">8 עד 17°</span></span></a></li>
-        <li><a class="hm-card" href="london-june.html"><picture><source type="image/avif" srcset="images/home/month-june-320.avif 320w, images/home/month-june-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-june-320.webp 320w, images/home/month-june-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-june-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">יוני</span><span class="hm-temp">11 עד 20°</span></span></a></li>
-        <li><a class="hm-card" href="london-july.html"><picture><source type="image/avif" srcset="images/home/month-july-320.avif 320w, images/home/month-july-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-july-320.webp 320w, images/home/month-july-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-july-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">יולי</span><span class="hm-temp">13 עד 22°</span></span></a></li>
-        <li><a class="hm-card" href="london-august.html"><picture><source type="image/avif" srcset="images/home/month-august-320.avif 320w, images/home/month-august-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-august-320.webp 320w, images/home/month-august-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-august-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">אוגוסט</span><span class="hm-temp">13 עד 22°</span></span></a></li>
-        <li><a class="hm-card" href="london-september.html"><picture><source type="image/avif" srcset="images/home/month-september-320.avif 320w, images/home/month-september-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-september-320.webp 320w, images/home/month-september-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-september-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">ספטמבר</span><span class="hm-temp">11 עד 19°</span></span></a></li>
-        <li><a class="hm-card" href="london-october.html"><picture><source type="image/avif" srcset="images/home/month-october-320.avif 320w, images/home/month-october-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-october-320.webp 320w, images/home/month-october-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-october-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">אוקטובר</span><span class="hm-temp">9 עד 16°</span></span></a></li>
-        <li><a class="hm-card" href="london-november.html"><picture><source type="image/avif" srcset="images/home/month-november-320.avif 320w, images/home/month-november-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-november-320.webp 320w, images/home/month-november-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-november-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">נובמבר</span><span class="hm-temp">5 עד 11°</span></span></a></li>
-        <li><a class="hm-card" href="london-december.html"><picture><source type="image/avif" srcset="images/home/month-december-320.avif 320w, images/home/month-december-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/home/month-december-320.webp 320w, images/home/month-december-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/home/month-december-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">דצמבר</span><span class="hm-temp">2 עד 8°</span></span></a></li>
+        <li><a class="hm-card" href="london-january.html"><picture><source type="image/avif" srcset="images/cc/month-january-320.avif 320w, images/cc/month-january-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-january-320.webp 320w, images/cc/month-january-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-january-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">ינואר</span><span class="hm-temp">3 עד 8°</span></span></a></li>
+        <li><a class="hm-card" href="london-february.html"><picture><source type="image/avif" srcset="images/cc/month-february-320.avif 320w, images/cc/month-february-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-february-320.webp 320w, images/cc/month-february-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-february-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">פברואר</span><span class="hm-temp">3 עד 9°</span></span></a></li>
+        <li><a class="hm-card" href="london-march.html"><picture><source type="image/avif" srcset="images/cc/month-march-320.avif 320w, images/cc/month-march-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-march-320.webp 320w, images/cc/month-march-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-march-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">מרץ</span><span class="hm-temp">3 עד 10°</span></span></a></li>
+        <li><a class="hm-card" href="london-april.html"><picture><source type="image/avif" srcset="images/cc/month-april-320.avif 320w, images/cc/month-april-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-april-320.webp 320w, images/cc/month-april-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-april-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">אפריל</span><span class="hm-temp">5 עד 13°</span></span></a></li>
+        <li><a class="hm-card" href="london-may.html"><picture><source type="image/avif" srcset="images/cc/month-may-320.avif 320w, images/cc/month-may-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-may-320.webp 320w, images/cc/month-may-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-may-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">מאי</span><span class="hm-temp">8 עד 17°</span></span></a></li>
+        <li><a class="hm-card" href="london-june.html"><picture><source type="image/avif" srcset="images/cc/month-june-320.avif 320w, images/cc/month-june-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-june-320.webp 320w, images/cc/month-june-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-june-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">יוני</span><span class="hm-temp">11 עד 20°</span></span></a></li>
+        <li><a class="hm-card" href="london-july.html"><picture><source type="image/avif" srcset="images/cc/month-july-320.avif 320w, images/cc/month-july-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-july-320.webp 320w, images/cc/month-july-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-july-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">יולי</span><span class="hm-temp">13 עד 22°</span></span></a></li>
+        <li><a class="hm-card" href="london-august.html"><picture><source type="image/avif" srcset="images/cc/month-august-320.avif 320w, images/cc/month-august-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-august-320.webp 320w, images/cc/month-august-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-august-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">אוגוסט</span><span class="hm-temp">13 עד 22°</span></span></a></li>
+        <li><a class="hm-card" href="london-september.html"><picture><source type="image/avif" srcset="images/cc/month-september-320.avif 320w, images/cc/month-september-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-september-320.webp 320w, images/cc/month-september-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-september-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">ספטמבר</span><span class="hm-temp">11 עד 19°</span></span></a></li>
+        <li><a class="hm-card" href="london-october.html"><picture><source type="image/avif" srcset="images/cc/month-october-320.avif 320w, images/cc/month-october-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-october-320.webp 320w, images/cc/month-october-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-october-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">אוקטובר</span><span class="hm-temp">9 עד 16°</span></span></a></li>
+        <li><a class="hm-card" href="london-november.html"><picture><source type="image/avif" srcset="images/cc/month-november-320.avif 320w, images/cc/month-november-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-november-320.webp 320w, images/cc/month-november-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-november-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">נובמבר</span><span class="hm-temp">5 עד 11°</span></span></a></li>
+        <li><a class="hm-card" href="london-december.html"><picture><source type="image/avif" srcset="images/cc/month-december-320.avif 320w, images/cc/month-december-560.avif 560w" sizes="(max-width: 620px) 31vw, 190px"><source type="image/webp" srcset="images/cc/month-december-320.webp 320w, images/cc/month-december-560.webp 560w" sizes="(max-width: 620px) 31vw, 190px"><img src="images/cc/month-december-320.jpg" alt="" width="320" height="240" loading="lazy" decoding="async"></picture><span class="hm-label"><span class="hm-name">דצמבר</span><span class="hm-temp">2 עד 8°</span></span></a></li>
       </ul>
       <div class="hm-links">
         <a href="london-by-month.html" class="hm-all">להשוואה בין כל החודשים <i class="fas fa-arrow-left" aria-hidden="true"></i></a>
@@ -320,44 +308,12 @@
       <a href="whats-new.html" class="wnc-all">לכל העדכונים <i class="fas fa-arrow-left"></i></a>
     </div>
     <template id="wn-items">
-          <a href="guide-winter-lights.html" class="wnc"
-             data-wn-title="הדלקת תאורת החג: קרנבי, מרילבון וקובנט גארדן"
-             data-wn-type="אירועים"
-             data-wn-pubdate="2026-10-04"
-             data-wn-kind="upcoming_event" data-wn-from="2026-09-05" data-wn-expires="2026-11-13" data-wn-sort="2026-11-04|2026-11-12|2026-10-04-christmas-lights-switch-on">
-            <span class="wnc-img" style="background-image:url('images/winter-lights.jpg');background-image:image-set(url('images/winter-lights.webp') type('image/webp'), url('images/winter-lights.jpg') type('image/jpeg'))"></span>
-            <span class="wnc-body">
-              <span class="wnc-meta">
-                <span class="wnc-cat"><i class="fas fa-calendar-check"></i> אירועים</span>
-                <time datetime="2026-11-04" data-wn-event-start="2026-11-04" data-wn-event-end="2026-11-12">4 עד 12 בנובמבר 2026</time>
-              </span>
-              <span class="wnc-title">הדלקת תאורת החג: קרנבי, מרילבון וקובנט גארדן</span>
-              <span class="wnc-sum">קרנבי סטריט נדלקת ב-4 בנובמבר, מרילבון ב-11 וקובנט גארדן ב-12. המועד באוקספורד סטריט וברג׳נט סטריט מתפרסם באוקטובר.</span>
-              <span class="wnc-go">למסלול תאורת החג <i class="fas fa-arrow-left"></i></span>
-            </span>
-          </a>
-          <a href="guide-events-bonfire.html" class="wnc"
-             data-wn-title="ליל המדורות ב-5 בנובמבר: זיקוקים ומדורות בכל העיר"
-             data-wn-type="אירועים"
-             data-wn-pubdate="2026-10-04"
-             data-wn-kind="upcoming_event" data-wn-from="2026-09-06" data-wn-expires="2026-11-06" data-wn-sort="2026-11-05|2026-11-05|2026-10-04-bonfire-night-2026">
-            <span class="wnc-img" style="background-image:url('images/events-bonfire.jpg');background-image:image-set(url('images/events-bonfire.webp') type('image/webp'), url('images/events-bonfire.jpg') type('image/jpeg'))"></span>
-            <span class="wnc-body">
-              <span class="wnc-meta">
-                <span class="wnc-cat"><i class="fas fa-calendar-check"></i> אירועים</span>
-                <time datetime="2026-11-05" data-wn-event-start="2026-11-05" data-wn-event-end="2026-11-05">5 בנובמבר 2026</time>
-              </span>
-              <span class="wnc-title">ליל המדורות ב-5 בנובמבר: זיקוקים ומדורות בכל העיר</span>
-              <span class="wnc-sum">בחמישה בנובמבר מדליקים מדורות ומשגרים זיקוקים בכל לונדון. הרבה אירועים מתקיימים בסוף השבוע הקרוב לתאריך, והגדולים מוכרים כרטיסים מראש.</span>
-              <span class="wnc-go">למדריך ליל המדורות <i class="fas fa-arrow-left"></i></span>
-            </span>
-          </a>
           <a href="guide-winter-christmas.html" class="wnc"
              data-wn-title="כריסמס בקיו: מסלול האורות נפתח ב-13 בנובמבר"
              data-wn-type="אירועים"
              data-wn-pubdate="2026-10-04"
              data-wn-kind="upcoming_event" data-wn-from="2026-09-14" data-wn-expires="2027-01-04" data-wn-sort="2026-11-13|2027-01-03|2026-10-04-christmas-at-kew-2026">
-            <span class="wnc-img" style="background-image:url('images/posts/kew-palm-house-hero.jpg');background-image:image-set(url('images/posts/kew-palm-house-hero.webp') type('image/webp'), url('images/posts/kew-palm-house-hero.jpg') type('image/jpeg'))"></span>
+            <span class="wnc-img" style="background-image:url('images/cc/kew-temperate-house.jpg');background-image:image-set(url('images/cc/kew-temperate-house.webp') type('image/webp'), url('images/cc/kew-temperate-house.jpg') type('image/jpeg'))"></span>
             <span class="wnc-body">
               <span class="wnc-meta">
                 <span class="wnc-cat"><i class="fas fa-calendar-check"></i> אירועים</span>
@@ -373,7 +329,7 @@
              data-wn-type="אירועים"
              data-wn-pubdate="2026-10-04"
              data-wn-kind="upcoming_event" data-wn-from="2026-09-20" data-wn-expires="2027-01-04" data-wn-sort="2026-11-19|2027-01-03|2026-10-04-winter-wonderland-2026">
-            <span class="wnc-img" style="background-image:url('images/winter-markets.jpg');background-image:image-set(url('images/winter-markets.webp') type('image/webp'), url('images/winter-markets.jpg') type('image/jpeg'))"></span>
+            <span class="wnc-img" style="background-image:url('images/cc/hyde-park-winter-wonderland.jpg');background-image:image-set(url('images/cc/hyde-park-winter-wonderland.webp') type('image/webp'), url('images/cc/hyde-park-winter-wonderland.jpg') type('image/jpeg'))"></span>
             <span class="wnc-body">
               <span class="wnc-meta">
                 <span class="wnc-cat"><i class="fas fa-calendar-check"></i> אירועים</span>
@@ -458,6 +414,9 @@
       </div>
     </div>
   </section>
+<!-- gl-chrome:photo-credit -->
+<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: ינואר <a href="https://commons.wikimedia.org/wiki/File:Frosty_morning_at_Bushy_Park_2025-01-11.jpg" target="_blank" rel="noopener">mendhak</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; פברואר <a href="https://commons.wikimedia.org/wiki/File:London,_China_Town_--_2016_--_4874.jpg" target="_blank" rel="noopener">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; מרץ <a href="https://commons.wikimedia.org/wiki/File:Daffodils_in_St_James%27s_Park_-_geograph.org.uk_-_2862648.jpg" target="_blank" rel="noopener">Marathon</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; אפריל <a href="https://commons.wikimedia.org/wiki/File:Cherry_blossom_and_playground,_Eltham_Park_South_-_geograph.org.uk_-_3936577.jpg" target="_blank" rel="noopener">Marathon</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; מאי <a href="https://commons.wikimedia.org/wiki/File:Wisteria_arbour,_Grove_House_-_geograph.org.uk_-_3973897.jpg" target="_blank" rel="noopener">Mark Percy</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; יוני <a href="https://commons.wikimedia.org/wiki/File:Soldiers_Trooping_the_Colour,_16th_June_2007.jpg" target="_blank" rel="noopener">Jon</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; יולי <a href="https://commons.wikimedia.org/wiki/File:London_Royal_Albert_Hall-20130715-RM-175400.jpg" target="_blank" rel="noopener">Reinhold Möller</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; אוגוסט <a href="https://commons.wikimedia.org/wiki/File:Notting_Hill_Carnival_2014_(2).JPG" target="_blank" rel="noopener">David Sedlecký</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; ספטמבר <a href="https://commons.wikimedia.org/wiki/File:Triton_Fountain,_Regent%27s_Park,_March_2024_02.jpg" target="_blank" rel="noopener">Mike Peel (www.mikepeel.net)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; אוקטובר <a href="https://commons.wikimedia.org/wiki/File:Red_Deer_Cervus_Elaphus_in_Richmond_Park_2024_02.jpg" target="_blank" rel="noopener">Julian Herzog</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; נובמבר <a href="https://commons.wikimedia.org/wiki/File:The_Lord_Mayor%27s_Show_-_geograph.org.uk_-_2958914.jpg" target="_blank" rel="noopener">Colin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; דצמבר <a href="https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_with_Christmas_tree_2023-12-17.jpg" target="_blank" rel="noopener">Matt Brown</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>; כריסמס בקיו <a href="https://commons.wikimedia.org/wiki/File:At_Royal_Botanic_Gardens,_Kew_2024_255.jpg" target="_blank" rel="noopener">Mike Peel (www.mikepeel.net)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; ויינטר וונדרלנד <a href="https://commons.wikimedia.org/wiki/File:Hyde_Park_Winter_Wonderland_2011_-_37.jpg" target="_blank" rel="noopener">Garry Knight</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>; בונה המסלול <a href="https://commons.wikimedia.org/wiki/File:London_MMB_N5_Russell_Square.jpg" target="_blank" rel="noopener">mattbuck</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+<!-- /gl-chrome:photo-credit -->
   </main>
 
   <!-- כותרת תחתונה -->
@@ -530,9 +489,9 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 <script src="accessibility-widget.js?v=2" defer></script>
-<script src="install-prompt.js" defer></script>
+<script src="install-prompt.js?v=2" defer></script>
 <script src="whats-new.js?v=2" defer></script>
 
 <form name="golondon-suggestions" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
@@ -587,5 +546,6 @@
   })();
 </script>
 <script src="analytics.js?v=6" defer></script>
+<script src="chrome.js?v=4" defer></script>
 </body>
 </html>

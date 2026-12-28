@@ -15,17 +15,17 @@
   <meta property="og:title" content="מסלול טיול בלונדון בהתאמה אישית בחינם" />
   <meta property="og:description" content="בנו בחינם מסלול טיול בלונדון לפי 3, 4, 5 או 7 ימים, תחומי עניין, ילדים וכשרות, עם חלוקה לאזורים, זמנים ותחנות רכבת." />
   <meta property="og:url" content="https://golondon.co.il/planner" />
-  <meta property="og:image" content="https://golondon.co.il/images/planner-hero.jpg" />
+  <meta property="og:image" content="https://golondon.co.il/images/cc/london-tower-bridge-aerial.jpg" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="גו לונדון" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="מסלול טיול בלונדון בהתאמה אישית בחינם" />
   <meta name="twitter:description" content="בנו בחינם מסלול טיול בלונדון לפי 3, 4, 5 או 7 ימים, תחומי עניין, ילדים וכשרות, עם חלוקה לאזורים, זמנים ותחנות רכבת." />
-  <meta name="twitter:image" content="https://golondon.co.il/images/planner-hero.jpg" />
+  <meta name="twitter:image" content="https://golondon.co.il/images/cc/london-tower-bridge-aerial.jpg" />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <!-- אותו תצלום, ב-WebP: 900 פיקסלים במובייל, 1600 במסך רחב. ה-media זהה לזה שב-.page-hero::before, בלי הורדה כפולה -->
-  <link rel="preload" as="image" href="images/planner-hero-900.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />
-  <link rel="preload" as="image" href="images/planner-hero.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" />
+  <link rel="preload" as="image" href="images/cc/london-tower-bridge-aerial-m.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px)" />
+  <link rel="preload" as="image" href="images/cc/london-tower-bridge-aerial.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <script type="application/ld+json">
   {
@@ -67,9 +67,9 @@
 
     /* כותרת עמוד בפריסה מלאה: תצלום אווירי ברקע, שכבת כהות מדורגת, וטקסט קריא לחלוטין */
     .page-hero { position: relative; background: #0a0a1a; padding: 104px 24px 86px; text-align: center; overflow: hidden; }
-    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/planner-hero.jpg?v=2') center 45% / cover no-repeat; transform: scale(1.04); filter: saturate(1.04); z-index: 0; }
-    .page-hero::before { background-image: image-set(url('images/planner-hero.webp') type('image/webp'), url('images/planner-hero.jpg?v=2') type('image/jpeg')); }
-    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/planner-hero-900.webp') type('image/webp'), url('images/planner-hero.jpg?v=2') type('image/jpeg')); } }
+    .page-hero::before { content: ""; position: absolute; inset: 0; background: url('images/cc/london-tower-bridge-aerial.jpg') center 45% / cover no-repeat; transform: scale(1.04); filter: saturate(1.04); z-index: 0; }
+    .page-hero::before { background-image: image-set(url('images/cc/london-tower-bridge-aerial.webp') type('image/webp'), url('images/cc/london-tower-bridge-aerial.jpg') type('image/jpeg')); }
+    @media (max-width: 700px) { .page-hero::before { background-image: image-set(url('images/cc/london-tower-bridge-aerial-m.webp') type('image/webp'), url('images/cc/london-tower-bridge-aerial-m.jpg') type('image/jpeg')); } }
     .page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1;
       background: linear-gradient(180deg, rgba(10,10,26,0.30) 0%, rgba(10,10,26,0.46) 45%, rgba(10,10,26,0.92) 100%),
                   linear-gradient(100deg, rgba(220,38,38,0.26) 0%, rgba(234,88,12,0.08) 55%, rgba(10,10,26,0) 100%); }
@@ -253,6 +253,20 @@
       בעמוד (כ-0.10 מתוך 0.16). עם רוחב קבוע הגובה לא משתנה. המראה אחרי הטעינה זהה.
     */
     .mode-tab i { flex: none; display: inline-block; width: 1.25em; overflow: hidden; text-align: center; }
+    /*
+      התווית של "סביבי" והגלישה לשתי שורות בנייד כתובות כאן מראש, ולא רק
+      ב-planner-nearby.js. קודם הלשונית נכתבה מחדש אחרי טעינת הנתונים,
+      ירדה לשורה שנייה ודחפה את הטופס. עכשיו הפריסה הראשונה היא הסופית.
+    */
+    .nb-tag { display: inline-block; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 50px;
+      background: rgba(220,38,38,.14); color: #B91C1C; margin-inline-start: 5px; vertical-align: middle; white-space: nowrap; }
+    .mode-tab.active .nb-tag { background: rgba(255,255,255,.24); color: #fff; }
+    @media (max-width: 560px) {
+      .mode-tabs { flex-wrap: wrap; }
+      .mode-tab { flex: 1 1 auto; min-width: 0; font-size: 13px; padding-inline: 10px; }
+      #tab-nearby { flex-basis: 100%; }
+      .nb-tag { font-size: 9.5px; padding: 2px 6px; }
+    }
 
     /* ההרכבה הידנית */
     .manual-intro {
@@ -722,19 +736,22 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Go London" />
-  <link rel="stylesheet" href="accessibility-widget.css" />
+  <link rel="stylesheet" href="accessibility-widget.css" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="accessibility-widget.css" /></noscript>
   <link rel="stylesheet" href="theme-light.css?v=16" />
+  <link rel="stylesheet" href="chrome.css?v=4" />
 </head>
-<body>
+<body class="gl-shell">
 
-<nav class="navbar">
-  <a href="index.html" class="logo">
-    <img src="images/logo.png?v=2" alt="גו לונדון" class="logo-img" width="86" height="48" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-    <div class="logo-text-fallback"><span class="logo-go">GO</span><span class="logo-london">LONDON</span></div>
-    <span class="logo-slogan">המדריך הישראלי ללונדון</span>
-  </a>
-  <a href="index.html" class="back-btn"><i class="fas fa-arrow-right"></i> חזרה לדף הבית</a>
-</nav>
+<!-- gl-chrome:header -->
+<header class="gl-site">
+  <div class="gl-bar">
+    <a class="gl-logo" href="index.html" aria-label="גו לונדון, דף הבית"><img src="images/logo.png?v=2" alt="גו לונדון" width="72" height="40" /></a>
+    <nav class="gl-nav" aria-label="ניווט ראשי"><a href="planner.html" aria-current="page">בונה המסלול</a><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav>
+    <div class="gl-tools"><form class="gl-search" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><a class="gl-cta" href="planner.html" data-gl-cta="shell_header">בנו מסלול</a><button type="button" class="gl-search-btn gl-menu-btn" aria-label="חיפוש באתר" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-search" aria-hidden="true"></i></button><button type="button" class="gl-menu-btn" aria-label="תפריט" aria-expanded="false" aria-controls="gl-panel"><i class="fas fa-bars" aria-hidden="true"></i></button></div>
+  </div>
+  <div class="gl-panel" id="gl-panel"><form class="gl-search gl-search-m" action="search.html" role="search"><input type="search" name="q" placeholder="חיפוש: מקום, מדריך, שאלה" aria-label="חיפוש באתר" /><button type="submit" aria-label="חיפוש"><i class="fas fa-search" aria-hidden="true"></i></button></form><nav aria-label="ניווט ראשי בנייד"><a href="planner.html" aria-current="page">בונה המסלול</a><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="london-by-month.html">לפי חודשים</a><a href="kosher-map.html">כשרות</a></nav><a class="gl-cta" href="planner.html" data-gl-cta="shell_menu">בנו מסלול</a></div>
+</header>
+<!-- /gl-chrome:header -->
 
 <main>
 <div class="page-hero hero-photo">
@@ -753,7 +770,7 @@
       <i class="fas fa-hand-pointer"></i> אני מרכיב לבד
     </button>
     <button class="mode-tab" id="tab-nearby" type="button" role="tab" aria-selected="false" aria-controls="panel-nearby">
-      <i class="fas fa-location-crosshairs"></i> סביבי
+      <i class="fas fa-location-crosshairs"></i> סביבי <span class="nb-tag">כל לונדון על המפה</span>
     </button>
   </div>
 
@@ -764,31 +781,31 @@
     <div class="field">
       <label class="field-label" id="lbl-days">כמה ימים אתם בלונדון?</label>
       <span class="field-hint">לא כולל את יום הנחיתה אם הוא מגיע בערב</span>
-      <div class="chips" id="days" role="group" aria-labelledby="lbl-days"></div>
+      <div class="chips" id="days" role="group" aria-labelledby="lbl-days"><button type="button" class="chip chip-day" aria-pressed="false"><span>1</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>2</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>3</span></button><button type="button" class="chip chip-day" aria-pressed="true"><span>4</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>5</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>6</span></button><button type="button" class="chip chip-day" aria-pressed="false"><span>7+</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-interests">מה הכי מעניין אתכם?</label>
       <span class="field-hint">אפשר לבחור כמה, ואפשר גם לא לבחור כלום ולקבל מסלול מאוזן</span>
-      <div class="chips" id="interests" role="group" aria-labelledby="lbl-interests"></div>
+      <div class="chips" id="interests" role="group" aria-labelledby="lbl-interests"><button type="button" class="chip" aria-pressed="false"><span>🏛️</span><span>מוזיאונים ותרבות</span></button><button type="button" class="chip" aria-pressed="false"><span>👁️</span><span>נופים ותצפיות</span></button><button type="button" class="chip" aria-pressed="false"><span>👑</span><span>היסטוריה ומלוכה</span></button><button type="button" class="chip" aria-pressed="false"><span>🍽️</span><span>שווקים ואוכל</span></button><button type="button" class="chip" aria-pressed="false"><span>🌳</span><span>פארקים וטבע</span></button><button type="button" class="chip" aria-pressed="false"><span>🎨</span><span>רחוב ואמנות עכשווית</span></button><button type="button" class="chip" aria-pressed="false"><span>🧸</span><span>אטרקציות לילדים</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-who">מי נוסע?</label>
       <span class="field-hint">אם נוסעים עם ילדים, בחרו את טווחי הגיל הרלוונטיים. אפשר לבחור כמה. המסלול והמומלצות יתאימו את עצמם</span>
-      <div class="chips" id="who" role="group" aria-labelledby="lbl-who"></div>
+      <div class="chips" id="who" role="group" aria-labelledby="lbl-who"><button type="button" class="chip" aria-pressed="true"><span>🧑‍🤝‍🧑</span><span>מבוגרים בלבד</span></button><button type="button" class="chip" aria-pressed="false"><span>👶</span><span>תינוקות ופעוטות (עד גיל 4)</span></button><button type="button" class="chip" aria-pressed="false"><span>🧒</span><span>ילדים (5 עד 11)</span></button><button type="button" class="chip" aria-pressed="false"><span>🧑</span><span>נוער (12 עד 17)</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-stay">איפה אתם ישנים?</label>
       <span class="field-hint">לא חובה, אבל זה משנה את הסדר. היום הראשון יתחיל קרוב למלון, ולכל יום נסמן כמה נסיעה הוא דורש. עוד לא הזמנתם? נמליץ לכם על אזור בסוף</span>
-      <div class="chips" id="stay" role="group" aria-labelledby="lbl-stay"></div>
+      <div class="chips" id="stay" role="group" aria-labelledby="lbl-stay"><button type="button" class="chip" aria-pressed="true"><span>🤔</span><span>עוד לא יודעים</span></button><button type="button" class="chip" aria-pressed="false"><span>🏛️</span><span>וסטמינסטר ומרכז העיר</span></button><button type="button" class="chip" aria-pressed="false"><span>🌉</span><span>הגדה הדרומית</span></button><button type="button" class="chip" aria-pressed="false"><span>🏙️</span><span>הסיטי ומזרח</span></button><button type="button" class="chip" aria-pressed="false"><span>🎸</span><span>קמדן וצפון</span></button><button type="button" class="chip" aria-pressed="false"><span>🖌️</span><span>שורדיץ&#x27; ומזרח טרנדי</span></button><button type="button" class="chip" aria-pressed="false"><span>🎨</span><span>קנזינגטון ומערב</span></button></div>
     </div>
 
     <div class="field">
       <label class="field-label" id="lbl-budget">מה גישת התקציב שלכם?</label>
       <span class="field-hint">בלונדון יש המון אטרקציות חינמיות ברמה גבוהה, כולל רוב המוזיאונים הגדולים</span>
-      <div class="chips" id="budget" role="group" aria-labelledby="lbl-budget"></div>
+      <div class="chips" id="budget" role="group" aria-labelledby="lbl-budget"><button type="button" class="chip" aria-pressed="false"><span>🪙</span><span>לחסוך כמה שאפשר</span></button><button type="button" class="chip" aria-pressed="true"><span>⚖️</span><span>מאוזן</span></button><button type="button" class="chip" aria-pressed="false"><span>✨</span><span>התקציב לא חוסם</span></button></div>
     </div>
 
     <button class="build-btn" id="build" type="button">
@@ -905,6 +922,9 @@
   <p class="data-credit">נתוני מיקום: © תורמי OpenStreetMap, ברישיון ODbL. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a></p>
 
 </div>
+<!-- gl-chrome:photo-credit -->
+<p class="gl-photo-credit">צילומים בעמוד הזה מוויקישיתוף, ברישיונות קריאייטיב קומונס, נחתכו והוקטנו: תמונת הפתיחה, גשר המגדלים מלמעלה <a href="https://commons.wikimedia.org/wiki/File:London_Tower_Bridge_(193364893).jpeg" target="_blank" rel="noopener">Dronepicr</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</p>
+<!-- /gl-chrome:photo-credit -->
 </main>
 
 <div class="toast" id="toast"></div>
@@ -3361,7 +3381,7 @@
 </script>
 
 <script src="accessibility-widget.js?v=2" defer></script>
-<script src="install-prompt.js" defer></script>
+<script src="install-prompt.js?v=2" defer></script>
 <script src="affiliate.js?v=4" defer></script>
 <script src="community-ask.js?v=4" defer></script>
 <script src="place-info.js?v=12" defer></script>
@@ -3369,5 +3389,25 @@
 <script src="planner-nearby.js?v=14" defer></script>
 <script src="analytics.js?v=5" defer></script>
 <script src="journal-offer-card.js?v=4" defer></script>
+<!-- gl-chrome:footer -->
+<footer class="gl-foot">
+  <div class="in">
+    <div>
+      <img src="images/logo.png?v=2" alt="גו לונדון" width="86" height="48" loading="lazy" />
+      <p class="about">המדריך הישראלי ללונדון. מידע שנבדק מול מקורות רשמיים, עם תאריך בדיקה גלוי, וכלים לתכנון בעברית.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" rel="noopener" aria-label="פייסבוק"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/go.london.group/" target="_blank" rel="noopener" aria-label="אינסטגרם"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.tiktok.com/@golondon.il" target="_blank" rel="noopener" aria-label="טיקטוק"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div><h2>תכנון</h2><a href="planner.html">בונה המסלול</a><a href="london-by-month.html">לונדון לפי חודשים</a><a href="before-you-fly.html">לפני שטסים</a><a href="checklist.html">צ'קליסט</a><a href="guide-mistakes.html">טעויות נפוצות</a></div>
+    <div><h2>מדריכים</h2><a href="guide-areas.html">אזורים</a><a href="guide-attractions.html">אטרקציות</a><a href="guide-transport.html">תחבורה</a><a href="guide-stay.html">לינה</a><a href="guide-kosher.html">אוכל כשר</a><a href="guide-kids.html">עם ילדים</a></div>
+    <div><h2>גו לונדון</h2><a href="about.html">אודות</a><a href="disclosure.html">גילוי נאות</a><a href="https://www.facebook.com/groups/golondonisrael?locale=he_IL" target="_blank" rel="noopener">הקהילה בפייסבוק</a><a href="contact.html">יצירת קשר</a><a href="search.html">חיפוש באתר</a></div>
+  </div>
+  <div class="legal"><span>© 2026 גו לונדון</span><a href="terms.html">תקנון</a><a href="privacy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a><a href="disclosure.html">גילוי נאות</a></div>
+</footer>
+<!-- /gl-chrome:footer -->
+<script src="chrome.js?v=4" defer></script>
 </body>
 </html>

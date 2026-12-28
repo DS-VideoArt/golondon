@@ -56,9 +56,11 @@ setInterval(fetchGBP, 60 * 60 * 1000);
 
 // ===== ניווט — גלילה
 const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 20);
-});
+if (navbar) {
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  });
+}
 
 // תפריט נייד
 const burger = document.getElementById('burger');
@@ -68,22 +70,25 @@ const mobileMenu = document.getElementById('mobileMenu');
   דרך לסגור אותו בלי לחפש את הכפתור. aria-expanded מסונכרן לכל
   שינוי, ו-Escape סוגר ומחזיר את המיקוד לכפתור שפתח.
 */
-function setMenu(open) {
-  mobileMenu.classList.toggle('open', open);
-  burger.setAttribute('aria-expanded', String(open));
-}
-burger.setAttribute('aria-expanded', 'false');
-burger.setAttribute('aria-controls', 'mobileMenu');
-burger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
-mobileMenu.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => setMenu(false));
-});
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
-    setMenu(false);
-    burger.focus();
+/* בעמודים עם המעטפת האחידה (build_chrome.py) התפריט מנוהל ב-chrome.js, ואין burger */
+if (burger && mobileMenu) {
+  function setMenu(open) {
+    mobileMenu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
   }
-});
+  burger.setAttribute('aria-expanded', 'false');
+  burger.setAttribute('aria-controls', 'mobileMenu');
+  burger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenu(false));
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      setMenu(false);
+      burger.focus();
+    }
+  });
+}
 
 // מונה מספרים סטטיסטיקה
 function animateCounter(el) {

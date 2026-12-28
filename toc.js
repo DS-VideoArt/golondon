@@ -135,7 +135,17 @@
       עד 0.29 בעמודי תחבורה ו-ETA. אחרי שורת הנתונים הוא דוחף רק תוכן
       שנמצא ממילא מתחת לקצה המסך.
     */
-    anchor.parentNode.insertBefore(box, anchor);
+    /*
+      תיבת "התשובות המהירות" בראש המדריך מכילה לפעמים את הכותרת הראשונה.
+      הכנסה לפניה דחפה את התיבה, שכבר נראית במסך, אל מתחת לקצה המסך:
+      קפיצת פריסה של כ-0.10 בכריסמס ובעמודי החודשים. אחרי התיבה התפריט
+      דוחף רק תוכן שנמצא ממילא מתחת לקצה המסך.
+    */
+    if (anchor !== first && anchor.classList && anchor.classList.contains('quick')) {
+      anchor.parentNode.insertBefore(box, anchor.nextSibling);
+    } else {
+      anchor.parentNode.insertBefore(box, anchor);
+    }
   }
 
   if (document.readyState === 'loading') {

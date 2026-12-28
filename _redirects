@@ -197,8 +197,10 @@
 /add_reel_text.py                              /404.html                                  404!
 /build_article.py                              /404.html                                  404!
 /build_attractions.py                          /404.html                                  404!
+/build_chrome.py                               /404.html                                  404!
 /build_guides.py                               /404.html                                  404!
 /build_plan_codes.py                           /404.html                                  404!
+/build_planner_chips.py                        /404.html                                  404!
 /build_redirects.py                            /404.html                                  404!
 /build_routes.py                               /404.html                                  404!
 /build_search_index.py                         /404.html                                  404!
